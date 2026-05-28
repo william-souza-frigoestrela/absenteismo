@@ -225,7 +225,7 @@ table Absenteismo
 			IF(Absenteismo[TipoClassificacao] = "Abono: Home Office",0,
 			IF(Absenteismo[TipoClassificacao] = "Atestado Medico",Absenteismo[BASE] - Absenteismo[HTRAB],
 			IF(Absenteismo[TipoClassificacao] = "Abono: Falta de Produção",0,
-			IF(Absenteismo[TipoClassificacao] = "Gravidez",Absenteismo[JORNADADEVIDA],
+			IF(Absenteismo[TipoClassificacao] = "Gravidez" && Absenteismo[MOTIVO] ="Z34",0,
 			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" &&  Absenteismo[CODFILIAL] in {104,12,105}, Absenteismo[ATRASO],
 			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" && Absenteismo[ATRASO] < 30, 0,
 			IF(Absenteismo[BASE] = Absenteismo[ATRASO],0,
