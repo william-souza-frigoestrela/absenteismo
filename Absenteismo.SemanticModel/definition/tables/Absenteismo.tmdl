@@ -1,0 +1,733 @@
+table Absenteismo
+	lineageTag: e030642a-1fcf-4acf-bdec-722e3f607c16
+
+	measure HA = ```
+			
+			VAR Horas = INT(CALCULATE(SUM(Absenteismo[HrAusencia])) / 60)
+			VAR MinutosRestantes = MOD(CALCULATE(SUM(Absenteismo[HrAusencia])), 60)
+			RETURN
+			FORMAT(Horas, "00") & ":" & FORMAT(MinutosRestantes, "00")
+			
+			```
+		lineageTag: 26c8a5fb-ad03-4c34-b557-0f88c478a76a
+
+	measure HNT = ```
+			
+			VAR Horas = INT(CALCULATE(SUM(Absenteismo[HrNormalTrabalhada])) / 60)
+			VAR MinutosRestantes = MOD(CALCULATE(SUM(Absenteismo[HrNormalTrabalhada])), 60)
+			RETURN
+			FORMAT(Horas, "00") & ":" & FORMAT(MinutosRestantes, "00")
+			
+			```
+		lineageTag: be8b3146-7dbe-4742-8ee8-a8825c13c2a7
+
+	measure Absenteismo = DIVIDE(CALCULATE(SUM(Absenteismo[HrAusencia])), CALCULATE(SUM(Absenteismo[JORNADADEVIDA])),0)+0
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: ed47a787-7782-4894-99ad-a828a63b59fa
+
+	measure 'HA Médico' = ```
+			
+			VAR Horas = INT(CALCULATE(SUM(Absenteismo[HrAusencia]),Absenteismo[ClassificacaoAbsenteismo] = "Médico") / 60)
+			VAR MinutosRestantes = MOD(CALCULATE(SUM(Absenteismo[HrAusencia]),Absenteismo[ClassificacaoAbsenteismo] = "Médico"), 60)
+			RETURN
+			FORMAT(Horas, "00") & ":" & FORMAT(MinutosRestantes, "00")
+			
+			```
+		lineageTag: 1a984959-b98a-41c2-b25f-9562cd7f74a1
+
+	measure 'HA Legal' =
+			
+			VAR Horas = INT(CALCULATE(SUM(Absenteismo[HrAusencia]),Absenteismo[ClassificacaoAbsenteismo] = "Legal") / 60)
+			VAR MinutosRestantes = MOD(CALCULATE(SUM(Absenteismo[HrAusencia]),Absenteismo[ClassificacaoAbsenteismo] = "Legal"), 60)
+			RETURN
+			FORMAT(Horas, "00") & ":" & FORMAT(MinutosRestantes, "00")
+		lineageTag: 0e17a2ec-8877-4beb-b948-ef1fcb07689b
+
+	measure 'HA Injustificado' =
+			
+			VAR Horas = INT(CALCULATE(SUM(Absenteismo[HrAusencia]),Absenteismo[ClassificacaoAbsenteismo] = "Injustificado") / 60)
+			VAR MinutosRestantes = MOD(CALCULATE(SUM(Absenteismo[HrAusencia]),Absenteismo[ClassificacaoAbsenteismo] = "Injustificado"), 60)
+			RETURN
+			FORMAT(Horas, "00") & ":" & FORMAT(MinutosRestantes, "00")
+		lineageTag: 0f89e546-4117-4f9f-a0f6-cbeaac68220f
+
+	measure 'Absenteismo Médico' = DIVIDE([mHamedica], CALCULATE(SUM(Absenteismo[JORNADADEVIDA])),0)+0
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 67bdf04c-f882-4131-83ac-7d75b6c75103
+
+	measure mHamedica = CALCULATE(SUM(Absenteismo[HrAusencia]),Absenteismo[ClassificacaoAbsenteismo] = "Médico")
+		lineageTag: b614ffb8-68a8-4163-b98d-22bba4ccc1df
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure mHaLegal = CALCULATE(SUM(Absenteismo[HrAusencia]),Absenteismo[ClassificacaoAbsenteismo] = "Legal")
+		lineageTag: a30fe7f2-75d3-4db2-910a-b9766eacd36c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure mHAInjustificado = CALCULATE(SUM(Absenteismo[HrAusencia]),Absenteismo[ClassificacaoAbsenteismo] = "Injustificado")
+		lineageTag: 0f8e3445-2c4e-4437-827c-63d9351a68dd
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Absenteismo Legal' = DIVIDE([mHaLegal], CALCULATE(SUM(Absenteismo[JORNADADEVIDA])),0)+0
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: c8b40a85-2493-4c83-aad7-9e758ef6b708
+
+	measure 'Absenteismo Injustificado' = DIVIDE([mHAInjustificado], CALCULATE(SUM(Absenteismo[JORNADADEVIDA])),0)+0
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 89175959-14cb-4f7b-8205-bb6eed1efaff
+
+	measure 'Jornada do Dia' =
+			
+			VAR Horas = INT(CALCULATE(SUM(Absenteismo[Jornada])) / 60)
+			VAR MinutosRestantes = MOD(CALCULATE(SUM(Absenteismo[Jornada])), 60)
+			RETURN
+			FORMAT(Horas, "00") & ":" & FORMAT(MinutosRestantes, "00")
+		lineageTag: d4fce62b-e46b-4935-ae93-6616855a7401
+
+	column TipoClassificacao =
+			
+			IF(Absenteismo[FERIADO] > 0 , "Feriado",
+			IF(Absenteismo[DESCANSO] > 0 && Absenteismo[BASE] = 0, "Descanso",
+			IF(Absenteismo[CODABONO] = "0023","Abono: Desligamento",
+			IF(Absenteismo[CODABONO] = "0002","Abono: Capacitação Teórica",
+			IF(Absenteismo[CODABONO] = "0003","Abono: Dia Letivo J.A",
+			IF(Absenteismo[CODABONO] = "0004","Abono: Folga Convenção (31)",
+			IF(Absenteismo[CODABONO] = "0005","Abono: Treinamento Reciclagem",
+			IF(Absenteismo[CODABONO] = "0006","Abono: Dispensa Operacional",
+			IF(Absenteismo[CODABONO] = "0007","Abono: Dispensa Operacional Parcial",
+			IF(Absenteismo[CODABONO] = "0008","Abono: Home Office",
+			IF(Absenteismo[CODABONO] = "0012","Abono: Licença Matrimonial",
+			IF(Absenteismo[CODABONO] = "0040","Abono: Abono de Horas",
+			IF(Absenteismo[CODABONO] = "0048","Abono: Inventário Rondonopolis",
+			IF(Absenteismo[CODABONO] = "0013","Abono: Licença Paternidade",
+			IF(Absenteismo[CODABONO] = "0010","Abono: Internação Conjugue",
+			IF(Absenteismo[CODABONO] = "0017","Abono: Amamentação",
+			IF(Absenteismo[CODABONO] = "0042","Abono: Inventário Valinhos",
+			IF(Absenteismo[CODABONO] = "0049","Abono: Reclusão",
+			IF(Absenteismo[CODABONO] = "0000","Atestado Medico",
+			IF(Absenteismo[CODABONO] = "0039","Abono: Serviço Comunitário",
+			IF(Absenteismo[CODABONO] = "0011","Abono: Internação Filho",
+			IF(Absenteismo[CODABONO] = "0032","Abono: Provas Escolares / Vestibular",
+			IF(Absenteismo[CODABONO] = "0022" && Absenteismo[CODCOLIGADA] = 2,"Abono: Falta de Produção",
+			IF(Absenteismo[CODABONO] = "0022","Abono: Atestado Judicial",
+			IF(Absenteismo[DIAS] > 15 && Absenteismo[MOTIVO] = "Z34", "Gravidez",
+			IF(Absenteismo[FALTA] = 0 && Absenteismo[BASE] > 0 && Absenteismo[CODABONO] = BLANK() && Absenteismo[DESCRICAOCID] = BLANK() && Absenteismo[CONTROLFERIAS] = BLANK(), "Jornada Normal",
+			IF(Absenteismo[CODABONO] = "0018","Abono: Folga",
+			IF(Absenteismo[CODABONO] = "0015","Abono: Serviço Militar",
+			IF(Absenteismo[CODABONO] = "0014","Abono: Atestado Obito",
+			IF(Absenteismo[CODABONO] = "0020","Abono: Integração - Reintegração",
+			IF(Absenteismo[CODABONO] = "0016","Abono: Acompanhar Filho ao Médico",
+			IF(Absenteismo[CODABONO] = "0021","Abono: Trabalho Externo",
+			IF(Absenteismo[CONTROLFERIAS] <> BLANK(), "Férias",
+			IF(Absenteismo[DIAS] >= 16 && Absenteismo[BASE] = 0, "Afastamento",
+			IF(Absenteismo[DIAS] < 16 && Absenteismo[DIAS] > 0 && Absenteismo[BASE] = 0, "Atestado",
+			IF(Absenteismo[HTRAB] > Absenteismo[BASE], "Jornada Normal",
+			IF(Absenteismo[FALTA] = Absenteismo[BASE] && Absenteismo[HTRAB] = 0 && Absenteismo[BASE] <> 0, "Falta",
+			IF(Absenteismo[FALTA] = 0 && Absenteismo[BASE] = 0 && Absenteismo[HTRAB] = 0 && Absenteismo[CODABONO] = BLANK() && Absenteismo[DIAS] = BLANK() &&Absenteismo[DESCRICAOCID] = BLANK(), "Descanso",
+			
+			
+			"Classificar"
+			))))))))))))))))))))))))))))))))))))))
+		lineageTag: 8bff35c3-b7fd-4626-b162-799db0e2c698
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column HrNormalTrabalhada =
+			
+			IF(Absenteismo[TipoClassificacao] = "Feriado", 0,
+			IF(Absenteismo[TipoClassificacao] = "Descanso", 0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Desligamento", 0,
+			
+			IF(Absenteismo[TipoClassificacao] = "Abono: Dia Letivo J.A",0,
+			
+			IF(Absenteismo[TipoClassificacao] = "Abono: Treinamento Reciclagem" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Treinamento Reciclagem" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			
+			IF(Absenteismo[TipoClassificacao] = "Abono: Folga" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Folga" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			
+			IF(Absenteismo[TipoClassificacao] = "Abono: Folga Convenção (31)" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Folga Convenção (31)" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			
+			IF(Absenteismo[TipoClassificacao] = "Abono: Integração - Reintegração" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Integração - Reintegração" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			
+			IF(Absenteismo[TipoClassificacao] = "Abono: Dispensa Operacional Parcial",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Home Office",Absenteismo[BASE],
+			IF(Absenteismo[TipoClassificacao] = "Atestado Medico",Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Falta de Produção",Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Gravidez",0,
+			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" && Absenteismo[HTRAB] >= Absenteismo[BASE], Absenteismo[BASE],
+			
+			IF(Absenteismo[TipoClassificacao] = "Abono: Serviço Militar",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Atestado Obito",0,
+			IF(Absenteismo[TipoClassificacao] = "",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Acompanhar Filho ao Médico",Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Trabalho Externo",Absenteismo[BASE],
+			IF(Absenteismo[TipoClassificacao] = "Férias", 0,
+			IF(Absenteismo[TipoClassificacao] = "Afastamento", 0,
+			IF(Absenteismo[TipoClassificacao] = "Falta", 0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Abono de Horas" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Abono de Horas" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Internação Conjugue" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Internação Conjugue" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Reclusão",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Serviço Comunitário" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Serviço Comunitário" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Atestado Judicial" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Atestado Judicial" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Provas Escolares / Vestibular" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Provas Escolares / Vestibular" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Amamentação" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Amamentaçãor" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Inventário Valinhos",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Inventário Rondonopolis",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Internação Filho" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Internação Filho" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Capacitação Teórica" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Capacitação Teórica" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Dispensa Operacional" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Dispensa Operacional" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			
+			IF(Absenteismo[TipoClassificacao] = "Abono: Licença Matrimonial" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Licença Matrimonial" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Licença Paternidade" && Absenteismo[HTRAB] < Absenteismo[BASE], Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Licença Paternidade" && Absenteismo[HTRAB] > Absenteismo[BASE], Absenteismo[BASE],
+			
+			
+			
+			0))))))))))))))))))))))))))))))))))))))))))))))))))))
+		formatString: #,0
+		lineageTag: 0c8da673-140a-4278-900e-136566bc82f8
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column HrAusencia = ```
+			
+			
+			var vr1 = 
+			IF(Absenteismo[CODSITUACAO] = "U" && Absenteismo[DATA] >= CALCULATE(MIN(Hist[DATAMUDANCA])), 0 ,
+			IF(Absenteismo[CODABONO] = "0024",0,
+			IF(Absenteismo[TipoClassificacao] = "Feriado", 0,
+			IF(Absenteismo[TipoClassificacao] = "Descanso", 0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Desligamento", 0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Capacitação Teórica",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Dia Letivo J.A",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Folga Convenção (31)",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Treinamento Reciclagem",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Dispensa Operacional",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Dispensa Operacional Parcial",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Home Office",0,
+			IF(Absenteismo[TipoClassificacao] = "Atestado Medico",Absenteismo[BASE] - Absenteismo[HTRAB],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Falta de Produção",0,
+			IF(Absenteismo[TipoClassificacao] = "Gravidez",Absenteismo[JORNADADEVIDA],
+			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" &&  Absenteismo[CODFILIAL] in {104,12,105}, Absenteismo[ATRASO],
+			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" && Absenteismo[ATRASO] < 30, 0,
+			IF(Absenteismo[BASE] = Absenteismo[ATRASO],0,
+			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" && Absenteismo[CODSECAO] in {"001.002.04.02.002","001.002.04.03.002","001.002.04.04.002","001.002.04.05.003","001.002.04.05.004","001.002.04.06.003","001.002.04.06.004","001.002.04.07.002","001.002.04.09.002"} && Absenteismo[ATRASO] < 300 && Absenteismo[DATA] <= DATE(2026,05,15),0 ,
+			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" && Absenteismo[CODSECAO] in {"001.002.04.02.002","001.002.04.03.002","001.002.04.04.002","001.002.04.05.003","001.002.04.05.004","001.002.04.06.003","001.002.04.06.004","001.002.04.07.002","001.002.04.09.002"} && Absenteismo[DATA] <= DATE(2026,05,15),Absenteismo[ATRASO] - (Absenteismo[JORNADADEVIDA]-Absenteismo[Jornada]),
+			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" ,Absenteismo[ATRASO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Folga",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Serviço Militar",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Atestado Obito",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Integração - Reintegração",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Acompanhar Filho ao Médico",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Trabalho Externo",0,
+			IF(Absenteismo[TipoClassificacao] = "Férias", 0,
+			IF(Absenteismo[TipoClassificacao] = "Afastamento", 0,
+			IF(Absenteismo[TipoClassificacao] = "Falta", Absenteismo[FALTA],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Abono de Horas",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Internação Conjugue",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Reclusão",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Serviço Comunitário",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Atestado Judicial",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Provas Escolares / Vestibular",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Amamentação" ,Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Licença Paternidade",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Inventário Valinhos",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Inventário Rondonopolis",0,
+			IF(Absenteismo[TipoClassificacao] = "Abono: Internação Filho",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Abono: Licença Matrimonial",Absenteismo[ABONO],
+			IF(Absenteismo[TipoClassificacao] = "Atestado",Absenteismo[JORNADADEVIDA],
+			
+			0)))))))))))))))))))))))))))))))))))))))) )))
+			
+			
+			var vr2 = RELATED(Horas[Minutos Descontar])
+			var vr3 = vr1 - vr2
+			
+			RETURN 
+			IF(Absenteismo[DATA] <= DATE(2026,05,15),
+			IF(vr3 < 0 ,0, vr3),vr1)
+			
+			
+			
+			```
+		lineageTag: b800ab89-aa18-4b0e-a618-5efaaec6ab09
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ClassificacaoAbsenteismo =
+			
+			IF(Absenteismo[CODSITUACAO] = "U" && Absenteismo[DATA] >= CALCULATE(MIN(Hist[DATAMUDANCA])), "Não Entra" ,
+			IF(Absenteismo[TipoClassificacao] = "Feriado", "Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Descanso",  "Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Desligamento","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Capacitação Teórica","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Dia Letivo J.A","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Folga Convenção (31)","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Treinamento Reciclagem","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Dispensa Operacional","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Dispensa Operacional Parcial","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Home Office","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Atestado Medico","Médico",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Falta de Produção","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Gravidez","Médico",
+			IF(Absenteismo[TipoClassificacao] = "Jornada Normal","Injustificado",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Folga","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Serviço Militar","Legal",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Atestado Obito","Legal",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Integração - Reintegração","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Acompanhar Filho ao Médico","Legal",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Trabalho Externo","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Férias", "Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Afastamento", "Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Falta", "Injustificado",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Abono de Horas","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Internação Conjugue","Médico",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Reclusão","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Serviço Comunitário","Legal",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Atestado Judicial","Legal",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Provas Escolares / Vestibular","Legal",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Amamentação" ,"Legal",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Licença Paternidade","Legal",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Inventário Valinhos","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Inventário Rondonopolis","Não Entra",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Internação Filho","Médico",
+			IF(Absenteismo[TipoClassificacao] = "Abono: Licença Matrimonial","Legal",
+			IF(Absenteismo[TipoClassificacao] = "Atestado","Médico",
+			
+			"ver")))))))))))))))))))))))))))))))))))))
+		lineageTag: bc9fc0c8-7a2c-480d-9c49-94de915c4edb
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column JORNADADEVIDA
+		dataType: double
+		formatString: 0
+		lineageTag: fe022fd3-be04-43e8-a532-3205d1c9002a
+		summarizeBy: sum
+		sourceColumn: JORNADADEVIDA
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Diferenca Dia' = IF(Absenteismo[BASE] <> Absenteismo[JORNADADEVIDA], "Sim","Não")
+		lineageTag: 4a9dcb80-0540-4872-b0d7-b7e7bf13a4d0
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Coligada = ```
+			
+			    SWITCH('Absenteismo'[CODCOLIGADA], 
+			    1, "1 - FRIGOESTRELA",
+			    2, "2 - ALIMENTOS ESTRELA",
+			    3, "3 - VADÃO TRANSPORTE",
+			    4, "4 - RADIO ALVORADA",
+			    5, "5 - OESTE GRAXARIA",
+			    6, "6 - ESTRELA MERCANTIL",
+			    10, "10 - AGROPECUARIA TURBILHAO",
+			    12, "12 - TABOADO RAÇÃO",
+			    13, "13 - ETIVALDO VADAO GOMES",
+			    14, "14 - ETIVALDO GOMES FILHO",
+			    15, "15 - ICARA MOLINA GOMES",
+			    "CADASTRAR COLIGADA"
+			)
+			```
+		lineageTag: 657b5d92-4087-45a1-9cd0-8dc6dc21a37e
+		summarizeBy: none
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Filial = ```
+			
+			SWITCH (
+			    Absenteismo[CODFILIAL],
+			    1, "1 - ADM ESTRELA",
+			    2, "2 - INDUSTRIA ESTRELA",
+			    4, "4 - TUPÃ",
+			    8, "8 - BOUTIQUE ESTRELA",
+			    12, "12 - RONDONOPOLIS",
+			    18, "18 - VALINHOS",
+			    20, "20 - SERRA",
+			    27, "27 - SÃO PAULO",
+			    29, "29 - BOUTIQUE SJRP",
+			    100, "100 - ALIMENTOS ESTRELA",
+			    104, "104 - SÃO LUIZ GONZAGA",
+			    105, "105 - IJUI",
+			    6, "6 - VADÃO TRANSPORTE",
+			    69, "69 - RADIO ALVORADA",
+			    72, "72 - OESTE GRAXARIA",
+			    985, "985 - AGROPECUARIA TURBILHAO",
+			    980, "980 - TABOADO RAÇÃO",
+			    94, "94 - VEREDA",
+			    99, "99 - VALE DO SOL",
+			    75, "75 - CHACARA RECREIO",
+			    77, "77 - FAZENDA TURBILHÃO",
+			    78, "78 - FAZENDA VITÓRIA",
+			    79, "79 - FAZENDA VISTA ALEGRE",
+			    80, "80 - CHACARA BOIADEIRO",
+			    83, "83 - FAZENDA TABOADO",
+			    89, "89 - JOIA DA PONTE",
+			    91, "91 - SITIO SOL",
+			    200, "200 - ESTRELA MERCANTIL",
+			    997, "997 - AGROPECUARIA TURBILHÃO", 
+			    "OUTROS"
+			)
+			```
+		lineageTag: f0455c43-e473-4a1e-8f1e-14a750bc09d6
+		summarizeBy: none
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Jornada =
+			
+			IF(Absenteismo[CODSECAO] in {"001.002.04.02.002","001.002.04.03.002","001.002.04.04.002","001.002.04.05.003","001.002.04.05.004","001.002.04.06.003","001.002.04.06.004","001.002.04.07.002","001.002.04.09.002"},
+			IF(Absenteismo[JORNADADEVIDA] > 300,300,Absenteismo[JORNADADEVIDA]),Absenteismo[JORNADADEVIDA])
+		lineageTag: 4d233c9a-d587-4a5e-85c9-4c750c2595e2
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pk = Absenteismo[CODFILIAL]&" - "&Absenteismo[DEPARTAMENTO]
+		lineageTag: 1d4db86c-4e52-4394-ad7c-563f373027ad
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column CODCOLIGADA
+		dataType: int64
+		formatString: 0
+		lineageTag: 8999c87a-7d6a-442d-aea2-78954d926d45
+		summarizeBy: sum
+		sourceColumn: CODCOLIGADA
+
+		annotation SummarizationSetBy = Automatic
+
+	column CODFILIAL
+		dataType: int64
+		formatString: 0
+		lineageTag: 523f150a-8309-4563-a32f-ad0062327ced
+		summarizeBy: sum
+		sourceColumn: CODFILIAL
+
+		annotation SummarizationSetBy = Automatic
+
+	column CHAPA
+		dataType: string
+		lineageTag: 483b11b4-66a9-4542-b50b-6b7176bedcd6
+		summarizeBy: none
+		sourceColumn: CHAPA
+
+		annotation SummarizationSetBy = Automatic
+
+	column DATA
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: e100f1e9-4f73-48fc-a675-e64a0c33299c
+		summarizeBy: none
+		sourceColumn: DATA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column NOME
+		dataType: string
+		lineageTag: 82a532e3-f87b-45cc-a7f5-c61413838a24
+		summarizeBy: none
+		sourceColumn: NOME
+
+		annotation SummarizationSetBy = Automatic
+
+	column CODSECAO
+		dataType: string
+		lineageTag: 43833bd9-1eb9-4555-8c49-478cb871e583
+		summarizeBy: none
+		sourceColumn: CODSECAO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DATAADMISSAO
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 560f382c-2f8f-4768-a48d-3aaeb5bbf503
+		summarizeBy: none
+		sourceColumn: DATAADMISSAO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DATADEMISSAO
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 01dc4f7b-8e73-470e-874e-aadbd4aa8030
+		summarizeBy: none
+		sourceColumn: DATADEMISSAO
+
+		annotation SummarizationSetBy = Automatic
+
+	column CODSITUACAO
+		dataType: string
+		lineageTag: 9008577b-fc80-4558-894a-127075b1bee8
+		summarizeBy: none
+		sourceColumn: CODSITUACAO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DEPARTAMENTO
+		dataType: string
+		lineageTag: 98f87cbf-7cfb-4369-93be-d0770354def4
+		summarizeBy: none
+		sourceColumn: DEPARTAMENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column SETOR
+		dataType: string
+		lineageTag: 4b184883-fb40-48e3-9253-4881160203a6
+		summarizeBy: none
+		sourceColumn: SETOR
+
+		annotation SummarizationSetBy = Automatic
+
+	column SECAO
+		dataType: string
+		lineageTag: 144318a2-83bc-4d88-860b-5670f972782d
+		summarizeBy: none
+		sourceColumn: SECAO
+
+		annotation SummarizationSetBy = Automatic
+
+	column FUNCAO
+		dataType: string
+		lineageTag: 58446465-7b06-453c-9d7a-ba3238b1d30d
+		summarizeBy: none
+		sourceColumn: FUNCAO
+
+		annotation SummarizationSetBy = Automatic
+
+	column SEXO
+		dataType: string
+		lineageTag: 3e0f4170-05f8-4403-9591-4009d10bd2bb
+		summarizeBy: none
+		sourceColumn: SEXO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DTNASCIMENTO
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 5c588bae-fa23-4a1b-b013-a93687c93227
+		summarizeBy: none
+		sourceColumn: DTNASCIMENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ATRASO
+		dataType: int64
+		formatString: 0
+		lineageTag: e0f149aa-091e-4070-8de4-6cab816d5d21
+		summarizeBy: sum
+		sourceColumn: ATRASO
+
+		annotation SummarizationSetBy = Automatic
+
+	column FALTA
+		dataType: int64
+		formatString: 0
+		lineageTag: 304de2d7-502b-4f7f-bd3a-6727f7254499
+		summarizeBy: sum
+		sourceColumn: FALTA
+
+		annotation SummarizationSetBy = Automatic
+
+	column HTRAB
+		dataType: int64
+		formatString: 0
+		lineageTag: 1bc9d044-d669-45cb-812a-f904c90c7f5b
+		summarizeBy: sum
+		sourceColumn: HTRAB
+
+		annotation SummarizationSetBy = Automatic
+
+	column EXTRAEXECUTADO
+		dataType: int64
+		formatString: 0
+		lineageTag: 26f17848-a98e-40f0-ae5e-a55ebc51e48d
+		summarizeBy: sum
+		sourceColumn: EXTRAEXECUTADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ADICIONAL
+		dataType: int64
+		formatString: 0
+		lineageTag: 8030316f-73a8-4907-b8b6-2ef204ff129a
+		summarizeBy: sum
+		sourceColumn: ADICIONAL
+
+		annotation SummarizationSetBy = Automatic
+
+	column ABONO
+		dataType: int64
+		formatString: 0
+		lineageTag: ee43943d-3478-4b2d-af82-4b9f5164537d
+		summarizeBy: sum
+		sourceColumn: ABONO
+
+		annotation SummarizationSetBy = Automatic
+
+	column BASE
+		dataType: int64
+		formatString: 0
+		lineageTag: 5791a893-9426-4c6e-8d47-2a52cc28de69
+		summarizeBy: sum
+		sourceColumn: BASE
+
+		annotation SummarizationSetBy = Automatic
+
+	column EXTRAAUTORIZADO
+		dataType: int64
+		formatString: 0
+		lineageTag: d673527f-de5b-4519-8308-c3911f09c624
+		summarizeBy: sum
+		sourceColumn: EXTRAAUTORIZADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMPENSADO
+		dataType: int64
+		formatString: 0
+		lineageTag: 19eeeed8-3693-4f3b-81c2-18e884726ef1
+		summarizeBy: sum
+		sourceColumn: COMPENSADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DESCANSO
+		dataType: int64
+		formatString: 0
+		lineageTag: 0911c6bc-a105-4017-a347-316ccc203d1c
+		summarizeBy: sum
+		sourceColumn: DESCANSO
+
+		annotation SummarizationSetBy = Automatic
+
+	column FERIADO
+		dataType: int64
+		formatString: 0
+		lineageTag: add6f595-657d-4d57-903c-4c9ae4f97137
+		summarizeBy: sum
+		sourceColumn: FERIADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column CODABONO
+		dataType: string
+		lineageTag: fed3812a-e8d1-4873-bf3a-8718ceea062f
+		summarizeBy: none
+		sourceColumn: CODABONO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DESCRICAO
+		dataType: string
+		lineageTag: 65dd503e-42c5-4883-8898-2cc123534e56
+		summarizeBy: none
+		sourceColumn: DESCRICAO
+
+		annotation SummarizationSetBy = Automatic
+
+	column MOTIVO
+		dataType: string
+		lineageTag: 3525afb2-a40a-4401-9a9b-f69f54fba475
+		summarizeBy: none
+		sourceColumn: MOTIVO
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIPO
+		dataType: string
+		lineageTag: 55e44a3e-80b4-4900-8431-f2db7da68906
+		summarizeBy: none
+		sourceColumn: TIPO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIAS
+		dataType: double
+		lineageTag: ce34b5f8-43d0-484d-9537-b5c9ee76611d
+		summarizeBy: sum
+		sourceColumn: DIAS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CONTROLFERIAS
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 21293762-d516-4797-b296-ce614b9408e6
+		summarizeBy: none
+		sourceColumn: CONTROLFERIAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column DESCRICAOCID
+		dataType: string
+		lineageTag: c92ee2d4-edf9-460c-a13e-6d6fef78cc1a
+		summarizeBy: none
+		sourceColumn: DESCRICAOCID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PkK = Absenteismo[DATA]&" - "&Absenteismo[CODSECAO]
+		lineageTag: b66d2ce7-55df-4164-b3aa-0a12dec5ef9e
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column chave = Absenteismo[CODCOLIGADA]&"-"&Absenteismo[CHAPA]
+		lineageTag: aa59361a-f604-48ed-b820-b99cdf396501
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Absenteismo = m
+		mode: import
+		source =
+				let
+				    Fonte = Oracle.Database("rm", [Query="select * from FPBIT_ABSENTEISMOANUAL", CreateNavigationProperties=false]),
+				    #"Valor Substituído" = Table.ReplaceValue(Fonte,1440,0,Replacer.ReplaceValue,{"JORNADADEVIDA"})
+				in
+				    #"Valor Substituído"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

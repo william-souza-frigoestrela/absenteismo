@@ -1,0 +1,5430 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "absenteismo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "absenteismo": {
+			            "State": "Generated",
+			            "Weight": 0.87
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.data.hierarquia_de_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hierarquia de data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hierarquia de information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.data.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.data.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.data.mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.data.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.dataadmissao.hierarquia_de_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATAADMISSAO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hierarquia de data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hierarquia de information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.dataadmissao.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATAADMISSAO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dataadmissao ano": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.dataadmissao.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATAADMISSAO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dataadmissao trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.dataadmissao.mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATAADMISSAO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dataadmissao mê": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.dataadmissao.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATAADMISSAO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dataadmissao dia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.datademissao.hierarquia_de_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATADEMISSAO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hierarquia de data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hierarquia de information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.datademissao.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATADEMISSAO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datademissao ano": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.datademissao.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATADEMISSAO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datademissao trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.datademissao.mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATADEMISSAO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datademissao mê": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.datademissao.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DATADEMISSAO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datademissao dia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.dtnascimento.hierarquia_de_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DTNASCIMENTO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hierarquia de data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hierarquia de information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.dtnascimento.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DTNASCIMENTO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dtnascimento ano": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.dtnascimento.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DTNASCIMENTO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dtnascimento trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.dtnascimento.mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DTNASCIMENTO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dtnascimento mê": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.dtnascimento.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "DTNASCIMENTO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dtnascimento dia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.controlferia.hierarquia_de_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "CONTROLFERIAS",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hierarquia de data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hierarquia de information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.controlferia.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "CONTROLFERIAS",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "controlferia ano": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.controlferia.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "CONTROLFERIAS",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "controlferia trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.controlferia.mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "CONTROLFERIAS",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "controlferia mê": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.controlferia.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "VariationSource": "CONTROLFERIAS",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "controlferia dia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.tipo_classificacao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "TipoClassificacao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo classificacao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TipoClassificacao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.hr_normal_trabalhada": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "HrNormalTrabalhada"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hr normal trabalhada": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "HrNormalTrabalhada": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.hr_ausencia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "HrAusencia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hr ausencia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "HrAusencia": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.classificacao_absenteismo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "ClassificacaoAbsenteismo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "classificacao absenteismo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ClassificacaoAbsenteismo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.ha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "HA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ausência Total": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.hnt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "HNT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hnt": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.jornadadevida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "JORNADADEVIDA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jornadadevida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.diferenca_dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "Diferenca Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "diferenca dia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.absenteismo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "Absenteismo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "absenteismo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.coligada": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "Coligada"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "coligada": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.filial": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "Filial"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "filial": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.HA_médico": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "HA Médico"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "HA médico": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ausência Médica": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.HA_legal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "HA Legal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "HA legal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ausência Legal": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.HA_injustificado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "HA Injustificado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "HA injustificado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ausência Injustificada": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.jornada": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "Jornada"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jornada": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.pk": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "pk"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "pk": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.absenteismo_médico": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "Absenteismo Médico"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "absenteismo médico": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.m_hamedica": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "mHamedica"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "m hamedica": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mHamedica": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.m_ha_legal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "mHaLegal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "m ha legal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mHaLegal": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.m_HA_injustificado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "mHAInjustificado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "m HA injustificado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mHAInjustificado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.absenteismo_legal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "Absenteismo Legal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "absenteismo legal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.absenteismo_injustificado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "Absenteismo Injustificado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "absenteismo injustificado": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "absenteismo.jornada_do_dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Absenteismo",
+			          "ConceptualProperty": "Jornada do Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jornada do dia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "absenteismo_dtnascimento_hierarquia_de_data_has_absenteismo_dtnascimento_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dtnascimento.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.dtnascimento.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê"
+			        }
+			      ]
+			    },
+			    "absenteismo_dtnascimento_hierarquia_de_data_has_absenteismo_dtnascimento_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dtnascimento.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.dtnascimento.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres"
+			        }
+			      ]
+			    },
+			    "absenteismo_dtnascimento_hierarquia_de_data_has_absenteismo_dtnascimento_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dtnascimento.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.dtnascimento.ano": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos"
+			        }
+			      ]
+			    },
+			    "absenteismo_dtnascimento_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dtnascimento": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento"
+			          }
+			        },
+			        "absenteismo.dtnascimento.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dtnascimentos_have_hierarquia_de_data"
+			        }
+			      ]
+			    },
+			    "absenteismo_datademissao_mê_has_absenteismo_datademissao_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.datademissao.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.mê"
+			          }
+			        },
+			        "absenteismo.datademissao.dia": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.mê"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_dias"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.dia"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_have_mê"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.dia"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.datademissao.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_are_in_mê26"
+			        }
+			      ]
+			    },
+			    "absenteismo_datademissao_trimestre_has_absenteismo_datademissao_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.datademissao.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.trimestre"
+			          }
+			        },
+			        "absenteismo.datademissao.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.trimestre"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_mê"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.mê"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_trimestres"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.mê"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.datademissao.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_are_in_trimestres26"
+			        }
+			      ]
+			    },
+			    "absenteismo_datademissao_ano_has_absenteismo_datademissao_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.datademissao.ano": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.ano"
+			          }
+			        },
+			        "absenteismo.datademissao.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.ano"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "anos_have_trimestres"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.trimestre"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_anos"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.datademissao.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_anos26"
+			        }
+			      ]
+			    },
+			    "absenteismo_datademissao_hierarquia_de_data_has_absenteismo_datademissao_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.datademissao.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.datademissao.dia": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_dias"
+			        }
+			      ]
+			    },
+			    "absenteismo_datademissao_hierarquia_de_data_has_absenteismo_datademissao_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.datademissao.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.datademissao.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê1"
+			        }
+			      ]
+			    },
+			    "absenteismo_datademissao_hierarquia_de_data_has_absenteismo_datademissao_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.datademissao.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.datademissao.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres1"
+			        }
+			      ]
+			    },
+			    "absenteismo_datademissao_hierarquia_de_data_has_absenteismo_datademissao_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.datademissao.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.datademissao.ano": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos1"
+			        }
+			      ]
+			    },
+			    "absenteismo_datademissao_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.datademissao": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao"
+			          }
+			        },
+			        "absenteismo.datademissao.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.datademissao"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datademissaos_have_hierarquia_de_data"
+			        }
+			      ]
+			    },
+			    "absenteismo_dataadmissao_mê_has_absenteismo_dataadmissao_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dataadmissao.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.mê"
+			          }
+			        },
+			        "absenteismo.dataadmissao.dia": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.mê"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_dias1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.dia"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_have_mê1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.dia"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_are_in_mê25"
+			        }
+			      ]
+			    },
+			    "absenteismo_dataadmissao_trimestre_has_absenteismo_dataadmissao_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dataadmissao.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.trimestre"
+			          }
+			        },
+			        "absenteismo.dataadmissao.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.trimestre"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_mê1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.mê"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_trimestres1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.mê"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_are_in_trimestres25"
+			        }
+			      ]
+			    },
+			    "absenteismo_dataadmissao_ano_has_absenteismo_dataadmissao_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dataadmissao.ano": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.ano"
+			          }
+			        },
+			        "absenteismo.dataadmissao.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.ano"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "anos_have_trimestres1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.trimestre"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_anos1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_anos25"
+			        }
+			      ]
+			    },
+			    "absenteismo_dataadmissao_hierarquia_de_data_has_absenteismo_dataadmissao_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dataadmissao.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.dataadmissao.dia": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_dias1"
+			        }
+			      ]
+			    },
+			    "absenteismo_dataadmissao_hierarquia_de_data_has_absenteismo_dataadmissao_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dataadmissao.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.dataadmissao.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê2"
+			        }
+			      ]
+			    },
+			    "absenteismo_dataadmissao_hierarquia_de_data_has_absenteismo_dataadmissao_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dataadmissao.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.dataadmissao.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres2"
+			        }
+			      ]
+			    },
+			    "absenteismo_dataadmissao_hierarquia_de_data_has_absenteismo_dataadmissao_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dataadmissao.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.dataadmissao.ano": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos2"
+			        }
+			      ]
+			    },
+			    "absenteismo_dataadmissao_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dataadmissao": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao"
+			          }
+			        },
+			        "absenteismo.dataadmissao.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dataadmissao"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dataadmissaos_have_hierarquia_de_data"
+			        }
+			      ]
+			    },
+			    "absenteismo_data_mê_has_absenteismo_data_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.data.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.data.mê"
+			          }
+			        },
+			        "absenteismo.data.dia": {
+			          "Target": {
+			            "Entity": "absenteismo.data.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.data.mê"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_dias2"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.data.dia"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_have_mê2"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.data.dia"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.data.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_are_in_mê24"
+			        }
+			      ]
+			    },
+			    "absenteismo_data_trimestre_has_absenteismo_data_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.data.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.data.trimestre"
+			          }
+			        },
+			        "absenteismo.data.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.data.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.data.trimestre"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_mê2"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.data.mê"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_trimestres2"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.data.mê"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.data.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_are_in_trimestres24"
+			        }
+			      ]
+			    },
+			    "absenteismo_data_ano_has_absenteismo_data_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.data.ano": {
+			          "Target": {
+			            "Entity": "absenteismo.data.ano"
+			          }
+			        },
+			        "absenteismo.data.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.data.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.data.ano"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "anos_have_trimestres2"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.data.trimestre"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_anos2"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.data.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.data.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_anos24"
+			        }
+			      ]
+			    },
+			    "absenteismo_data_hierarquia_de_data_has_absenteismo_data_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.data.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.data.dia": {
+			          "Target": {
+			            "Entity": "absenteismo.data.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.data.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_dias2"
+			        }
+			      ]
+			    },
+			    "absenteismo_data_hierarquia_de_data_has_absenteismo_data_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.data.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.data.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.data.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.data.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê3"
+			        }
+			      ]
+			    },
+			    "absenteismo_data_hierarquia_de_data_has_absenteismo_data_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.data.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.data.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.data.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.data.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres3"
+			        }
+			      ]
+			    },
+			    "absenteismo_data_hierarquia_de_data_has_absenteismo_data_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.data.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.data.ano": {
+			          "Target": {
+			            "Entity": "absenteismo.data.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.data.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos3"
+			        }
+			      ]
+			    },
+			    "absenteismo_data_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.data": {
+			          "Target": {
+			            "Entity": "absenteismo.data"
+			          }
+			        },
+			        "absenteismo.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.data.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "data_have_hierarquia_de_data"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_meta_absenteismo": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "meta_absenteismo": {
+			          "Target": {
+			            "Entity": "meta_absenteismo"
+			          },
+			          "Nouns": [
+			            {
+			              "pk": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "meta_absenteismo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_meta_absenteismos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "meta_absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "meta_absenteismos_have_absenteismos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_meta_absenteismo_realizado_absetenteismo": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "meta_absenteismo.realizado_absetenteismo": {
+			          "Target": {
+			            "Entity": "meta_absenteismo.realizado_absetenteismo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "meta_absenteismo.realizado_absetenteismo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have__realizado_absetenteismo"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_jornada_do_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.jornada_do_dia": {
+			          "Target": {
+			            "Entity": "absenteismo.jornada_do_dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.jornada_do_dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_jornada_do_dia"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_absenteismo_injustificado": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.absenteismo_injustificado": {
+			          "Target": {
+			            "Entity": "absenteismo.absenteismo_injustificado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.absenteismo_injustificado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_absenteismo_injustificado"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_absenteismo_legal": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.absenteismo_legal": {
+			          "Target": {
+			            "Entity": "absenteismo.absenteismo_legal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.absenteismo_legal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_absenteismo_legal"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_m_HA_injustificado": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.m_HA_injustificado": {
+			          "Target": {
+			            "Entity": "absenteismo.m_HA_injustificado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.m_HA_injustificado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_m_HA_injustificado"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_m_ha_legal": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.m_ha_legal": {
+			          "Target": {
+			            "Entity": "absenteismo.m_ha_legal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.m_ha_legal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_m_ha_legal"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_m_hamedica": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.m_hamedica": {
+			          "Target": {
+			            "Entity": "absenteismo.m_hamedica"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.m_hamedica"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_m_hamedica"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_absenteismo_médico": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.absenteismo_médico": {
+			          "Target": {
+			            "Entity": "absenteismo.absenteismo_médico"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.absenteismo_médico"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_absenteismo_médico"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_jornada": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.jornada": {
+			          "Target": {
+			            "Entity": "absenteismo.jornada"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.jornada"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_jornadas"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_codsecao": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.codsecao": {
+			          "Target": {
+			            "Entity": "absenteismo.codsecao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.codsecao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_codsecaos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_HA_injustificado": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.HA_injustificado": {
+			          "Target": {
+			            "Entity": "absenteismo.HA_injustificado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.HA_injustificado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_HA_injustificado"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_HA_legal": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.HA_legal": {
+			          "Target": {
+			            "Entity": "absenteismo.HA_legal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.HA_legal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_HA_legal"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_HA_médico": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.HA_médico": {
+			          "Target": {
+			            "Entity": "absenteismo.HA_médico"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.HA_médico"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_HA_médico"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_filial": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.filial": {
+			          "Target": {
+			            "Entity": "absenteismo.filial"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.filial"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_filial"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Adjectives": [
+			              {
+			                "filial": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "absenteismo.filial"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "filial_indicates_how_filial_absenteismos_are"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_coligada": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.coligada": {
+			          "Target": {
+			            "Entity": "absenteismo.coligada"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.coligada"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_coligadas"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_absenteismo": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo.absenteismo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.absenteismo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_absenteismo"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_diferenca_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.diferenca_dia": {
+			          "Target": {
+			            "Entity": "absenteismo.diferenca_dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.diferenca_dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_diferenca_dias"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_jornadadevida": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.jornadadevida": {
+			          "Target": {
+			            "Entity": "absenteismo.jornadadevida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.jornadadevida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_jornadadevidas"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_hnt": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.hnt": {
+			          "Target": {
+			            "Entity": "absenteismo.hnt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.hnt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_hnt"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_ha": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.ha": {
+			          "Target": {
+			            "Entity": "absenteismo.ha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.ha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_ha"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_classificacao_absenteismo": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.classificacao_absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo.classificacao_absenteismo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.classificacao_absenteismo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_classificacao_absenteismos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_hr_ausencia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.hr_ausencia": {
+			          "Target": {
+			            "Entity": "absenteismo.hr_ausencia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.hr_ausencia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_hr_ausencias"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_hr_normal_trabalhada": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.hr_normal_trabalhada": {
+			          "Target": {
+			            "Entity": "absenteismo.hr_normal_trabalhada"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.hr_normal_trabalhada"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_hr_normal_trabalhadas"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_tipo_classificacao": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.tipo_classificacao": {
+			          "Target": {
+			            "Entity": "absenteismo.tipo_classificacao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.tipo_classificacao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_tipo_classificacaos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_descricaocid": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.descricaocid": {
+			          "Target": {
+			            "Entity": "absenteismo.descricaocid"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.descricaocid"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_descricaocids"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_controlferia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.controlferia": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_controlferias"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_dias": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.dias": {
+			          "Target": {
+			            "Entity": "absenteismo.dias"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dias"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_dias"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_tipo": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.tipo": {
+			          "Target": {
+			            "Entity": "absenteismo.tipo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.tipo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_tipos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_motivo": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.motivo": {
+			          "Target": {
+			            "Entity": "absenteismo.motivo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.motivo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_motivos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_descricao": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.descricao": {
+			          "Target": {
+			            "Entity": "absenteismo.descricao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.descricao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_descricaos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_codabono": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.codabono": {
+			          "Target": {
+			            "Entity": "absenteismo.codabono"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.codabono"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_codabonos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_feriado": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.feriado": {
+			          "Target": {
+			            "Entity": "absenteismo.feriado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.feriado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_feriados"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_descanso": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.descanso": {
+			          "Target": {
+			            "Entity": "absenteismo.descanso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.descanso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_descansos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_compensado": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.compensado": {
+			          "Target": {
+			            "Entity": "absenteismo.compensado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.compensado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_compensados"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_extraautorizado": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.extraautorizado": {
+			          "Target": {
+			            "Entity": "absenteismo.extraautorizado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.extraautorizado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_extraautorizados"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_base": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.base": {
+			          "Target": {
+			            "Entity": "absenteismo.base"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_bases"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_abono": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.abono": {
+			          "Target": {
+			            "Entity": "absenteismo.abono"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.abono"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_abonos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_adicional": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.adicional": {
+			          "Target": {
+			            "Entity": "absenteismo.adicional"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.adicional"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_adicionals"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_extraexecutado": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.extraexecutado": {
+			          "Target": {
+			            "Entity": "absenteismo.extraexecutado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.extraexecutado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_extraexecutados"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_htrab": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.htrab": {
+			          "Target": {
+			            "Entity": "absenteismo.htrab"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.htrab"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_htrabs"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_falta": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.falta": {
+			          "Target": {
+			            "Entity": "absenteismo.falta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.falta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_faltas"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_atraso": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.atraso": {
+			          "Target": {
+			            "Entity": "absenteismo.atraso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.atraso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_atrasos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_dtnascimento": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.dtnascimento": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_dtnascimentos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_sexo": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.sexo": {
+			          "Target": {
+			            "Entity": "absenteismo.sexo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.sexo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_sexos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_funcao": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.funcao": {
+			          "Target": {
+			            "Entity": "absenteismo.funcao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.funcao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_funcaos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_secao": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.secao": {
+			          "Target": {
+			            "Entity": "absenteismo.secao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.secao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_secaos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_setor": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.setor": {
+			          "Target": {
+			            "Entity": "absenteismo.setor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.setor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_setors"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_departamento": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.departamento": {
+			          "Target": {
+			            "Entity": "absenteismo.departamento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.departamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_departamentos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_codsituacao": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.codsituacao": {
+			          "Target": {
+			            "Entity": "absenteismo.codsituacao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.codsituacao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_codsituacaos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_datademissao": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.datademissao": {
+			          "Target": {
+			            "Entity": "absenteismo.datademissao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.datademissao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_datademissaos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_dataadmissao": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.dataadmissao": {
+			          "Target": {
+			            "Entity": "absenteismo.dataadmissao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dataadmissao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_dataadmissaos"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_nome": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.nome": {
+			          "Target": {
+			            "Entity": "absenteismo.nome"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.nome"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_nome"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_data": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.data": {
+			          "Target": {
+			            "Entity": "absenteismo.data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_data"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_chapa": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.chapa": {
+			          "Target": {
+			            "Entity": "absenteismo.chapa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.chapa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_chapa"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_codfilial": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.codfilial": {
+			          "Target": {
+			            "Entity": "absenteismo.codfilial"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.codfilial"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_codfilials"
+			        }
+			      ]
+			    },
+			    "absenteismo_has_codcoligada": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo": {
+			          "Target": {
+			            "Entity": "absenteismo"
+			          }
+			        },
+			        "absenteismo.codcoligada": {
+			          "Target": {
+			            "Entity": "absenteismo.codcoligada"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.codcoligada"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "absenteismos_have_codcoligadas"
+			        }
+			      ]
+			    },
+			    "absenteismo_dtnascimento_hierarquia_de_data_has_absenteismo_dtnascimento_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dtnascimento.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.dtnascimento.dia": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_dias27"
+			        }
+			      ]
+			    },
+			    "absenteismo_dtnascimento_ano_has_absenteismo_dtnascimento_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dtnascimento.ano": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.ano"
+			          }
+			        },
+			        "absenteismo.dtnascimento.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.ano"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "anos_have_trimestres27"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.trimestre"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_anos27"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_anos27"
+			        }
+			      ]
+			    },
+			    "absenteismo_dtnascimento_trimestre_has_absenteismo_dtnascimento_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dtnascimento.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.trimestre"
+			          }
+			        },
+			        "absenteismo.dtnascimento.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.trimestre"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_mê27"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.mê"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_trimestres27"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.mê"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_are_in_trimestres27"
+			        }
+			      ]
+			    },
+			    "absenteismo_dtnascimento_mê_has_absenteismo_dtnascimento_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.dtnascimento.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.mê"
+			          }
+			        },
+			        "absenteismo.dtnascimento.dia": {
+			          "Target": {
+			            "Entity": "absenteismo.dtnascimento.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.mê"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_dias27"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.dia"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_have_mê27"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.dtnascimento.dia"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.dtnascimento.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_are_in_mê27"
+			        }
+			      ]
+			    },
+			    "absenteismo_controlferia_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.controlferia": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia"
+			          }
+			        },
+			        "absenteismo.controlferia.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "controlferias_have_hierarquia_de_data"
+			        }
+			      ]
+			    },
+			    "absenteismo_controlferia_hierarquia_de_data_has_absenteismo_controlferia_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.controlferia.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.controlferia.ano": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos28"
+			        }
+			      ]
+			    },
+			    "absenteismo_controlferia_hierarquia_de_data_has_absenteismo_controlferia_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.controlferia.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.controlferia.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres28"
+			        }
+			      ]
+			    },
+			    "absenteismo_controlferia_hierarquia_de_data_has_absenteismo_controlferia_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.controlferia.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.controlferia.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê28"
+			        }
+			      ]
+			    },
+			    "absenteismo_controlferia_hierarquia_de_data_has_absenteismo_controlferia_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.controlferia.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.hierarquia_de_data"
+			          }
+			        },
+			        "absenteismo.controlferia.dia": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_dias28"
+			        }
+			      ]
+			    },
+			    "absenteismo_controlferia_ano_has_absenteismo_controlferia_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.controlferia.ano": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.ano"
+			          }
+			        },
+			        "absenteismo.controlferia.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.ano"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "anos_have_trimestres28"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.trimestre"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_anos28"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.controlferia.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_anos28"
+			        }
+			      ]
+			    },
+			    "absenteismo_controlferia_trimestre_has_absenteismo_controlferia_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.controlferia.trimestre": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.trimestre"
+			          }
+			        },
+			        "absenteismo.controlferia.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.trimestre"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_mê28"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.mê"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_trimestres28"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.mê"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.controlferia.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_are_in_trimestres28"
+			        }
+			      ]
+			    },
+			    "absenteismo_controlferia_mê_has_absenteismo_controlferia_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Absenteismo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "absenteismo.controlferia.mê": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.mê"
+			          }
+			        },
+			        "absenteismo.controlferia.dia": {
+			          "Target": {
+			            "Entity": "absenteismo.controlferia.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.mê"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_dias28"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.dia"
+			            },
+			            "Object": {
+			              "Role": "absenteismo.controlferia.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_have_mê28"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "absenteismo.controlferia.dia"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "absenteismo.controlferia.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_are_in_mê28"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+
