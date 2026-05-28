@@ -1,0 +1,490 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "ccd5dab36be600a550d0",
+  "position": {
+    "x": 39.352226720647771,
+    "y": 201.13360323886639,
+    "z": 0,
+    "height": 371.65991902834008,
+    "width": 1222.8340080971659,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "Filial"
+                }
+              },
+              "queryRef": "Absenteismo.Filial",
+              "nativeQueryRef": "Filial"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "Coligada"
+                }
+              },
+              "queryRef": "Absenteismo.Coligada",
+              "nativeQueryRef": "Coligada"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "NOME"
+                }
+              },
+              "queryRef": "Absenteismo.NOME",
+              "nativeQueryRef": "NOME"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "Jornada do Dia"
+                }
+              },
+              "queryRef": "Absenteismo.Jornada do Dia",
+              "nativeQueryRef": "Jornada do Dia"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "HA Médico"
+                }
+              },
+              "queryRef": "Absenteismo.HA Médico",
+              "nativeQueryRef": "Ausência Médica",
+              "displayName": "Ausência Médica"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "Absenteismo Médico"
+                }
+              },
+              "queryRef": "Absenteismo.Absenteismo Médico",
+              "nativeQueryRef": "Absenteismo Médico"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "HA Legal"
+                }
+              },
+              "queryRef": "Absenteismo.HA Legal",
+              "nativeQueryRef": "Ausência Legal",
+              "displayName": "Ausência Legal"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "Absenteismo Legal"
+                }
+              },
+              "queryRef": "Absenteismo.Absenteismo Legal",
+              "nativeQueryRef": "Absenteismo Legal"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "HA Injustificado"
+                }
+              },
+              "queryRef": "Absenteismo.HA Injustificado",
+              "nativeQueryRef": "Ausência Injustificada",
+              "displayName": "Ausência Injustificada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "Absenteismo Injustificado"
+                }
+              },
+              "queryRef": "Absenteismo.Absenteismo Injustificado",
+              "nativeQueryRef": "Absenteismo Injustificado"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "HA"
+                }
+              },
+              "queryRef": "Absenteismo.HA",
+              "nativeQueryRef": "Ausência Total",
+              "displayName": "Ausência Total"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "Absenteismo"
+                }
+              },
+              "queryRef": "Absenteismo.Absenteismo",
+              "nativeQueryRef": "Absenteismo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "DEPARTAMENTO"
+                }
+              },
+              "queryRef": "Absenteismo.DEPARTAMENTO",
+              "nativeQueryRef": "DEPARTAMENTO"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Absenteismo"
+                        }
+                      },
+                      "Property": "SETOR"
+                    }
+                  },
+                  "Function": 3
+                }
+              },
+              "queryRef": "Absenteismo.SETOR",
+              "nativeQueryRef": "Primeiro SETOR"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Absenteismo"
+                    }
+                  },
+                  "Property": "SECAO"
+                }
+              },
+              "queryRef": "Absenteismo.SECAO",
+              "nativeQueryRef": "SECAO"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Absenteismo"
+                  }
+                },
+                "Property": "NOME"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontColorPrimary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontColorSecondary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "331.8468566329695D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Absenteismo.Coligada"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "72.06603431763887D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Absenteismo.HA Médico"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "78.64098221845893D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Absenteismo.Absenteismo Médico"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "92.73665432379251D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Absenteismo.Absenteismo Legal"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "103.47331334902188D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Absenteismo.Absenteismo Injustificado"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "90.39543660508295D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Absenteismo.HA Injustificado"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'% De Jornadas acima de 10 Horas por Semana'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'None'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6e981e5810a5e03a243b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "TipoClassificacao"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

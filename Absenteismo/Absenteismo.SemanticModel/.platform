@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Absenteismo"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b3169230-e7f0-4c93-8bb3-8687087d3c25"
+  }
+}

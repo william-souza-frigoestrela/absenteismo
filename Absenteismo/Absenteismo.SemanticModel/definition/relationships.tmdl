@@ -1,0 +1,10 @@
+relationship 6708b72a-eefd-e62f-e101-d861f70120e8
+	crossFilteringBehavior: bothDirections
+	fromColumn: Absenteismo.PkK
+	toColumn: Horas.PK
+
+relationship 24574fd3-4584-aa69-3044-e60abcc72447
+	crossFilteringBehavior: bothDirections
+	fromColumn: Absenteismo.chave
+	toColumn: Hist.chave
+

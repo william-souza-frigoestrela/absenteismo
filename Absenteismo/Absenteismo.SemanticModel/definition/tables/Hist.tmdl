@@ -1,0 +1,97 @@
+table Hist
+	lineageTag: f3f1af2e-4c39-4b6f-b52b-bb6b6222c8a0
+
+	column CODCOLIGADA
+		dataType: int64
+		formatString: 0
+		lineageTag: 7294ddae-9bbb-4f47-8bcb-3051805b3c86
+		summarizeBy: none
+		sourceColumn: CODCOLIGADA
+
+		annotation SummarizationSetBy = Automatic
+
+	column CHAPA
+		dataType: string
+		lineageTag: 32f5ed6c-29ac-456b-91c8-9f44d6afafc6
+		summarizeBy: none
+		sourceColumn: CHAPA
+
+		annotation SummarizationSetBy = Automatic
+
+	column DATAMUDANCA
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 449ea0bf-7b2f-4979-afe2-82ed60075538
+		summarizeBy: none
+		sourceColumn: DATAMUDANCA
+
+		annotation SummarizationSetBy = Automatic
+
+	column MOTIVO
+		dataType: string
+		lineageTag: 7a846a5c-0d71-4649-9000-bf8fc3b79e22
+		summarizeBy: none
+		sourceColumn: MOTIVO
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOVASITUACAO
+		dataType: string
+		lineageTag: 39521b1b-5423-43dc-95b8-2c1b7a246188
+		summarizeBy: none
+		sourceColumn: NOVASITUACAO
+
+		annotation SummarizationSetBy = Automatic
+
+	column RECCREATEDBY
+		dataType: string
+		lineageTag: 68a0b07d-398e-49ae-a9a9-bfee6493ea5d
+		summarizeBy: none
+		sourceColumn: RECCREATEDBY
+
+		annotation SummarizationSetBy = Automatic
+
+	column RECCREATEDON
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b8e2571f-1c55-4ff4-a355-3f86e7528c36
+		summarizeBy: none
+		sourceColumn: RECCREATEDON
+
+		annotation SummarizationSetBy = Automatic
+
+	column RECMODIFIEDBY
+		dataType: string
+		lineageTag: d6d05474-a543-43a0-85ee-c523f7acef25
+		summarizeBy: none
+		sourceColumn: RECMODIFIEDBY
+
+		annotation SummarizationSetBy = Automatic
+
+	column RECMODIFIEDON
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 8bf2265f-b904-4f70-ac6a-43aa763f7da8
+		summarizeBy: none
+		sourceColumn: RECMODIFIEDON
+
+		annotation SummarizationSetBy = Automatic
+
+	column chave = Hist[CODCOLIGADA]&"-"&Hist[CHAPA]
+		lineageTag: 74bd89fb-2714-46d0-af97-1940ee68a0b8
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Hist = m
+		mode: import
+		source =
+				let
+				    Fonte = Oracle.Database("rm", [HierarchicalNavigation=true, Query="SELECT * FROM PFHSTSIT P#(lf)WHERE P.NOVASITUACAO = 'U'"])
+				in
+				    Fonte
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

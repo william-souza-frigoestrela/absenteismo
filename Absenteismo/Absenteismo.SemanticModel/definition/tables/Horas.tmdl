@@ -1,0 +1,55 @@
+table Horas
+	lineageTag: 5b0198ca-2ba8-4f8c-a17c-ef96e586a9b6
+
+	column Data
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 5d739972-a0b5-4a66-a871-0ce518fb7a65
+		summarizeBy: none
+		sourceColumn: Data
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Secao
+		dataType: string
+		lineageTag: f487d0d2-194d-491e-9d52-b2eb0cadf52f
+		summarizeBy: none
+		sourceColumn: Secao
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Minutos Descontar'
+		dataType: int64
+		formatString: 0
+		lineageTag: a9dc4a65-2572-4b51-94dc-41fda83b5f34
+		summarizeBy: none
+		sourceColumn: Minutos Descontar
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column PK = Horas[Data]&" - "&Horas[Secao]
+		lineageTag: 3c85cf1c-c27e-48f8-af06-29a56d3be082
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Horas = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("\\192.168.2.167\rh\048 - PONTO\ABSENTEISMO\Abono.xlsx"), null, true),
+				    Horas_Sheet = Fonte{[Item="Horas",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Horas_Sheet, [PromoteAllScalars=true])
+				in
+				    #"Cabeçalhos Promovidos"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+
