@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "6b1059b9e647bd87960c",
   "position": {
-    "x": 39.017781541066896,
-    "y": 200.50804403048267,
+    "x": 39.014778325123153,
+    "y": 196.84729064039408,
     "z": 0,
-    "height": 449.78831498729892,
-    "width": 1187.874682472481,
+    "height": 449.55665024630542,
+    "width": 1188.1773399014778,
     "tabOrder": 0
   },
   "visual": {
@@ -43,7 +43,7 @@
               },
               "queryRef": "Absenteismo.Filial",
               "nativeQueryRef": "Filial",
-              "active": false
+              "active": true
             },
             {
               "field": {
@@ -58,7 +58,7 @@
               },
               "queryRef": "Absenteismo.DEPARTAMENTO",
               "nativeQueryRef": "DEPARTAMENTO",
-              "active": false
+              "active": true
             },
             {
               "field": {
@@ -73,7 +73,7 @@
               },
               "queryRef": "Absenteismo.SETOR",
               "nativeQueryRef": "SETOR",
-              "active": false
+              "active": true
             },
             {
               "field": {
@@ -88,7 +88,7 @@
               },
               "queryRef": "Absenteismo.SECAO",
               "nativeQueryRef": "SECAO",
-              "active": false
+              "active": true
             },
             {
               "field": {
@@ -103,7 +103,7 @@
               },
               "queryRef": "Absenteismo.NOME",
               "nativeQueryRef": "NOME",
-              "active": false
+              "active": true
             }
           ]
         },
@@ -183,7 +183,6 @@
             "queryRefs": [
               "Absenteismo.Coligada"
             ],
-            "isCollapsed": true,
             "identityKeys": [
               {
                 "Column": {
@@ -309,7 +308,7 @@
                   "identityValues": [
                     {
                       "Literal": {
-                        "Value": "'4 - TUPÃ'"
+                        "Value": "'12 - RONDONOPOLIS'"
                       }
                     }
                   ],
@@ -319,7 +318,7 @@
                       "identityValues": [
                         {
                           "Literal": {
-                            "Value": "' IN NATURA AREA FRIA'"
+                            "Value": "' ADMINISTRACAO'"
                           }
                         }
                       ],
@@ -329,7 +328,7 @@
                           "identityValues": [
                             {
                               "Literal": {
-                                "Value": "' DESOSSA'"
+                                "Value": "' COPA'"
                               }
                             }
                           ],
@@ -339,7 +338,7 @@
                               "identityValues": [
                                 {
                                   "Literal": {
-                                    "Value": "' DESOSSA 1º TURNO'"
+                                    "Value": "' COPA'"
                                   }
                                 }
                               ],
@@ -610,6 +609,132 @@
             }
           ]
         }
+      },
+      {
+        "name": "e198ea1d12b18a36a705",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "Coligada"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "c1d57d631e07300e4be3",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "Filial"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f238809b08420b700e39",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "DEPARTAMENTO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "fa467f76973b4d426d52",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "SETOR"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "020e07468ce3c039bdd4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "SECAO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "3d7088d3c0c6847abdb3",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "NOME"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "58d642b0c22650a83ebd",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "Jornada do Dia"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "29cbcd243503595144d4",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "HA"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "29929460079dee6b49e1",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "Absenteismo"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }
