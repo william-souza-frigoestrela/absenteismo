@@ -722,12 +722,12 @@ table Absenteismo
 		mode: import
 		source =
 				let
-				    Fonte = Oracle.Database("rm", [Query="select * from FPBIT_ABSENTEISMOANUAL", CreateNavigationProperties=false]),
+				    Fonte = Oracle.Database("rm", [Query="select *#(lf)  from FPBIT_ABSENTEISMOANUAL#(lf) where data <= TRUNC(SYSDATE) - 31#(lf)union#(lf)SELECT *#(lf)  FROM FPBI_ABSENTEISMOANUAL#(lf) WHERE DATA > TRUNC(SYSDATE) - 31", CreateNavigationProperties=false]),
 				    #"Valor Substituído" = Table.ReplaceValue(Fonte,1440,0,Replacer.ReplaceValue,{"JORNADADEVIDA"})
 				in
 				    #"Valor Substituído"
 
 	annotation PBI_NavigationStepName = Navegação
 
-	annotation PBI_ResultType = Table
+	annotation PBI_ResultType = Exception
 

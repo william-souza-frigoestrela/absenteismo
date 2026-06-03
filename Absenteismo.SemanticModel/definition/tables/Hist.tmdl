@@ -87,11 +87,12 @@ table Hist
 		mode: import
 		source =
 				let
-				    Fonte = Oracle.Database("rm", [HierarchicalNavigation=true, Query="SELECT * FROM PFHSTSIT P#(lf)WHERE P.NOVASITUACAO = 'U'"])
+				    Fonte = Oracle.Database("rm", [HierarchicalNavigation=true, Query="SELECT * FROM PFHSTSIT P#(lf)WHERE P.NOVASITUACAO = 'U'"]),
+				    #"Duplicatas Removidas" = Table.Distinct(Fonte, {"CHAPA"})
 				in
-				    Fonte
-
-	changedProperty = Name
+				    #"Duplicatas Removidas"
 
 	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
 
