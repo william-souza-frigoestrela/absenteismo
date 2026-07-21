@@ -212,7 +212,8 @@ table Absenteismo
 			
 			var vr1 = 
 			IF(Absenteismo[CODSITUACAO] = "U" && Absenteismo[DATA] >= CALCULATE(MIN(Hist[DATAMUDANCA])), 0 ,
-			IF(Absenteismo[CODABONO] = "0024",0,
+			IF(Absenteismo[CODABONO] = "0024" && Absenteismo[DATA] < DATE(2026,07,21),0,
+			IF(Absenteismo[CODABONO] = "0024" && Absenteismo[DATA] >= DATE(2026,07,21),Absenteismo[BASE] - (Absenteismo[HTRAB]),
 			IF(Absenteismo[TipoClassificacao] = "Feriado", 0,
 			IF(Absenteismo[TipoClassificacao] = "Descanso", 0,
 			IF(Absenteismo[TipoClassificacao] = "Abono: Desligamento", 0,
@@ -255,7 +256,7 @@ table Absenteismo
 			IF(Absenteismo[TipoClassificacao] = "Abono: Licença Matrimonial",Absenteismo[ABONO],
 			IF(Absenteismo[TipoClassificacao] = "Atestado",Absenteismo[JORNADADEVIDA],
 			
-			0)))))))))))))))))))))))))))))))))))))))) )))
+			0)))))))))))))))))))))))))))))))))))))))) ))))
 			
 			
 			var vr2 = RELATED(Horas[Minutos Descontar])

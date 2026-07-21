@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "8689846e6d61405de4d1",
   "position": {
-    "x": 27.692307692307693,
-    "y": 260.89068825910931,
+    "x": 19.45288753799392,
+    "y": 200.36474164133739,
     "z": 0,
-    "height": 448.90688259109311,
-    "width": 1251.9838056680162,
+    "height": 486.32218844984806,
+    "width": 1222.613981762918,
     "tabOrder": 0
   },
   "visual": {
@@ -350,7 +350,7 @@
                     "Entity": "Absenteismo"
                   }
                 },
-                "Property": "Coligada"
+                "Property": "NOME"
               }
             },
             "direction": "Ascending"
@@ -501,7 +501,6 @@
           }
         },
         "type": "Categorical",
-        "howCreated": "User",
         "objects": {
           "general": [
             {
@@ -517,6 +516,314 @@
             }
           ]
         }
+      },
+      {
+        "name": "2ae262e4e4d690207780",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "Filial"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "dc3cdb60ba319a8adcd5",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "Coligada"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "27316a773b1d9e941097",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "CHAPA"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "33dac7bc020198c88b26",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "NOME"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "d276f7c27ec3ce3308bc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "FUNCAO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "ed1fc67a040a3d9710e9",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "DEPARTAMENTO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "b7993ff710aa1004e7ce",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "SETOR"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "77249f4073987920be76",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "DATAADMISSAO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "d093dfec6c1a4389400c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "DATADEMISSAO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "cd580695832b14538c9d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "DTNASCIMENTO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "8147edeecdbd55d00b90",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "SECAO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "50b543b4e4c1821c2067",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "SEXO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "aa2624b0a2c77cc08a31",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "DATA"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "7ea319f7b088694da2e7",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "DESCRICAO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "250919bbb77370dc087c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "TIPO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f602130784091e8d7190",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "DESCRICAOCID"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "af87a1ec0581448be800",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "Jornada do Dia"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1642d65eaab77a0a150e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "HA Médico"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "bba7b4ba0a7d94ca29ab",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "HA Legal"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9b0a5ebad20301516680",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "HA Injustificado"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2f38bcb3910331714a78",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "HA"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2e5ed5e1a021246000eb",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Absenteismo"
+              }
+            },
+            "Property": "Absenteismo"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }
