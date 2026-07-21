@@ -277,6 +277,7 @@ table Absenteismo
 
 	column ClassificacaoAbsenteismo =
 			
+			IF(Absenteismo[CODSITUACAO] = "D" && Absenteismo[DATA] >= CALCULATE(MIN(Hist[DATAMUDANCA]), Hist[NOVASITUACAO] = "U"), "Não Entra" ,
 			IF(Absenteismo[CODSITUACAO] = "U" && Absenteismo[DATA] >= CALCULATE(MIN(Hist[DATAMUDANCA])), "Não Entra" ,
 			IF(Absenteismo[TipoClassificacao] = "Feriado", "Não Entra",
 			IF(Absenteismo[TipoClassificacao] = "Descanso",  "Não Entra",
@@ -315,7 +316,7 @@ table Absenteismo
 			IF(Absenteismo[TipoClassificacao] = "Abono: Licença Matrimonial","Legal",
 			IF(Absenteismo[TipoClassificacao] = "Atestado","Médico",
 			
-			"ver")))))))))))))))))))))))))))))))))))))
+			"ver"))))))))))))))))))))))))))))))))))))))
 		lineageTag: bc9fc0c8-7a2c-480d-9c49-94de915c4edb
 		summarizeBy: none
 
@@ -722,12 +723,29 @@ table Absenteismo
 		mode: import
 		source =
 				let
-				    Fonte = Oracle.Database("rm", [Query="select *#(lf)  from FPBIT_ABSENTEISMOANUAL#(lf) where data <= TRUNC(SYSDATE) - 31#(lf)union#(lf)SELECT *#(lf)  FROM FPBI_ABSENTEISMOANUAL#(lf) WHERE DATA > TRUNC(SYSDATE) - 31", CreateNavigationProperties=false]),
+				    Fonte = Oracle.Database(
+				        "rm",
+				        [
+				            Query="
+				select *
+				from FPBIT_ABSENTEISMOANUAL
+				where data <= TRUNC(SYSDATE) - 31
+				
+				union all
+				
+				SELECT *
+				FROM FPBI_ABSENTEISMOANUAL
+				WHERE DATA > TRUNC(SYSDATE) - 31
+				",
+				            CommandTimeout = #duration(0, 0, 60, 0),  // 60 minutos
+				            CreateNavigationProperties=false
+				        ]
+				    ),
 				    #"Valor Substituído" = Table.ReplaceValue(Fonte,1440,0,Replacer.ReplaceValue,{"JORNADADEVIDA"})
 				in
 				    #"Valor Substituído"
 
 	annotation PBI_NavigationStepName = Navegação
 
-	annotation PBI_ResultType = Exception
+	annotation PBI_ResultType = Table
 
