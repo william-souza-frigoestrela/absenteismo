@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "78519a4e20249925649a",
   "position": {
     "x": 255.34020618556698,
@@ -41,7 +41,7 @@
             "startDate": {
               "expr": {
                 "Literal": {
-                  "Value": "datetime'2025-12-21T00:00:00'"
+                  "Value": "datetime'2026-07-17T00:00:00'"
                 }
               }
             },
@@ -92,7 +92,7 @@
                         },
                         "Right": {
                           "Literal": {
-                            "Value": "datetime'2025-12-21T00:00:00'"
+                            "Value": "datetime'2026-07-17T00:00:00'"
                           }
                         }
                       }
