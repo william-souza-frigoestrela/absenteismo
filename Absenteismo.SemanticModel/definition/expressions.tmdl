@@ -1,0 +1,170 @@
+expression RangeStart = #datetime(2020, 1, 1, 0, 0, 0) meta [IsParameterQuery=true, Type="DateTime", IsParameterQueryRequired=true]
+	lineageTag: 9faf4e6a-9708-429a-b03e-563e7ee066df
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = DateTime
+
+expression RangeEnd = #datetime(2030, 12, 31, 0, 0, 0) meta [IsParameterQuery=true, Type="DateTime", IsParameterQueryRequired=true]
+	lineageTag: 6807e2e9-db97-421c-aba6-79fa295674ac
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = DateTime
+
+expression Diagnostics_Counters_2026-06-05_11:09 = ```
+		let
+		    TransformCsv = (filecontents as binary) => [
+		        Source = Csv.Document(filecontents,[Delimiter=",", Columns=9, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+		        result = Table.PromoteHeaders(Source, [PromoteAllScalars=true])
+		    ][result],
+		    CsvFiles = #table(type table[Id = text, File = text], {
+		        {"1.1", "C:\Users\william.souza\Microsoft\Power BI Desktop Store App\Traces\Diagnostics\EvaluationCounters_20260605T110910.090-48e2f3a9-7a28-41ba-8801-4a060335f01b-1-001.csv"},{"1.2", "C:\Users\william.souza\Microsoft\Power BI Desktop Store App\Traces\Diagnostics\EvaluationCounters_20260605T110919.591-48e2f3a9-7a28-41ba-8801-4a060335f01b-2-001.csv"}
+		    }),
+		    GetContents = Table.AddColumn(CsvFiles, "Content", each File.Contents([File])),
+		    AddColumn = Table.AddColumn(GetContents, "Transform File", each TransformCsv([Content])),
+		    ExpandedTransformFile = Table.ExpandTableColumn(AddColumn, "Transform File", 
+		                { "Timestamp", "Processor Time (%)", "Total Processor Time", "IO Data Bytes Per Second", "Commit (bytes)", "Working Set (bytes)" },
+		                { "Timestamp", "Processor Time (%)", "Total Processor Time", "IO Data Bytes Per Second", "Commit (bytes)", "Working Set (bytes)" }),
+		    TransformedColumns = Table.TransformColumnTypes(ExpandedTransformFile,
+		        {{"Timestamp", type datetime}, {"Processor Time (%)", Percentage.Type}, {"Total Processor Time", type duration}, {"IO Data Bytes Per Second", type number}, {"Commit (bytes)", Int64.Type}, {"Working Set (bytes)", Int64.Type}}),
+		    RemovedColumns = Table.RemoveColumns(TransformedColumns, {"File", "Content"})
+		in
+		    RemovedColumns
+		```
+	lineageTag: 9b6e27c5-2135-4b74-94c9-0d95c4d085d8
+	queryGroup: Diagnósticos
+
+expression Diagnostics_Detailed_2026-06-05_11:09 = ```
+		let
+		    Source = Json.Document(File.Contents("C:\Users\william.souza\Microsoft\Power BI Desktop Store App\Traces\Diagnostics\Diagnostics_Detailed_20260605T110933.941-b3a726b3-9819-4d82-afa6-e5533aab014b.json")),
+		    #"Converted to Table" = Table.FromList(Source, Splitter.SplitByNothing(), null, null, ExtraValues.Error),
+		    #"Expanded Column1" = Table.ExpandRecordColumn(#"Converted to Table", "Column1",
+		        {"Id", "Query", "Step", "Category", "DataSourceKind", "Operation", "StartTime", "EndTime", "ExclusiveDurationPct", "ExclusiveDuration", "Resource", "DataSourceQuery", "AdditionalInfo", "RowCount", "ContentLength", "IsUserQuery", "Path", "GroupId", "PartitionKey", "Process", "ActivityId", "DataSourceOperationIds"},
+		        {"Id", "Query", "Step", "Category", "Data Source Kind", "Operation", "Start Time", "End Time", "Exclusive Duration (%)", "Exclusive Duration", "Resource", "Data Source Query", "Additional Info", "Row Count", "Content Length", "Is User Query", "Path", "Group Id", "Partition Key", "Process", "Activity Id", "Data Source Operation Identifiers"}),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Expanded Column1", 
+		        {{"Id", type text}, {"Query", type text}, {"Step", type text}, {"Category", type text}, {"Data Source Kind", type text}, {"Operation", type text}, {"Start Time", type datetime}, {"End Time", type datetime}, {"Exclusive Duration (%)", Percentage.Type}, {"Exclusive Duration", type duration}, {"Resource", type text}, {"Data Source Query", type text}, {"Additional Info", type any}, {"Row Count", Int64.Type}, {"Content Length", Int64.Type}, {"Is User Query", type logical}, {"Path", type text}, {"Group Id", type number}, {"Partition Key", type text}, {"Process", type text}, {"Activity Id", type text}, {"Data Source Operation Identifiers", type any}})
+		in
+		    #"Changed Type"
+		```
+	lineageTag: dca4ff23-3b5d-4796-9e3c-280ecac7be46
+	queryGroup: Diagnósticos
+
+expression Diagnostics_Aggregated_2026-06-05_11:09 = ```
+		let
+		    Source = Json.Document(File.Contents("C:\Users\william.souza\Microsoft\Power BI Desktop Store App\Traces\Diagnostics\Diagnostics_Aggregated_20260605T110933.941-b3a726b3-9819-4d82-afa6-e5533aab014b.json")),
+		    #"Converted to Table" = Table.FromList(Source, Splitter.SplitByNothing(), null, null, ExtraValues.Error),
+		    #"Expanded Column1" = Table.ExpandRecordColumn(#"Converted to Table", "Column1",
+		        {"Id", "Query", "Step", "Category", "DataSourceKind", "Operation", "StartTime", "EndTime", "ExclusiveDurationPct", "ExclusiveDuration", "Resource", "DataSourceQuery", "AdditionalInfo", "RowCount", "ContentLength", "IsUserQuery", "Path", "GroupId", "PartitionKey"},
+		        {"Id", "Query", "Step", "Category", "Data Source Kind", "Operation", "Start Time", "End Time", "Exclusive Duration (%)", "Exclusive Duration", "Resource", "Data Source Query", "Additional Info", "Row Count", "Content Length", "Is User Query", "Path", "Group Id", "Partition Key"}),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Expanded Column1", 
+		        {{"Id", type text}, {"Query", type text}, {"Step", type text}, {"Category", type text}, {"Data Source Kind", type text}, {"Operation", type text}, {"Start Time", type datetime}, {"End Time", type datetime}, {"Exclusive Duration (%)", Percentage.Type}, {"Exclusive Duration", type duration}, {"Resource", type text}, {"Data Source Query", type text}, {"Additional Info", type any}, {"Row Count", Int64.Type}, {"Content Length", Int64.Type}, {"Is User Query", type logical}, {"Path", type text}, {"Group Id", type number}, {"Partition Key", type text}}),
+		    #"Linhas Classificadas" = Table.Sort(#"Changed Type",{{"Exclusive Duration", Order.Descending}})
+		in
+		    #"Linhas Classificadas"
+		```
+	lineageTag: a2ce743b-d3d4-46db-84d6-0a19dc958462
+	queryGroup: Diagnósticos
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+
+expression Diagnostics_Partitions_2026-06-05_11:09 = ```
+		let
+		    Source = Json.Document(File.Contents("C:\Users\william.souza\Microsoft\Power BI Desktop Store App\Traces\Diagnostics\Diagnostics_Partitions_20260605T110933.941-b3a726b3-9819-4d82-afa6-e5533aab014b.json")),
+		    #"Converted to Table" = Table.FromList(Source, Splitter.SplitByNothing(), null, null, ExtraValues.Error),
+		    #"Expanded Column1" = Table.ExpandRecordColumn(#"Converted to Table", "Column1",
+		        {"Id", "PartitionKey", "FirewallGroup", "AccessedResources", "PartitionInputs", "Expression", "StartTime", "EndTime", "Duration", "ExclusiveDuration", "ExclusiveDurationPct"},
+		        {"Id", "Partition Key", "Firewall Group", "Accessed Resources", "Partition Inputs", "Expression", "Start Time", "End Time", "Duration", "Exclusive Duration", "Exclusive Duration (%)"}),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Expanded Column1", 
+		        {{"Id", type text}, {"Partition Key", type text}, {"Firewall Group", type text}, {"Accessed Resources", type any}, {"Partition Inputs", type any}, {"Expression", type text}, {"Start Time", type datetime}, {"End Time", type datetime}, {"Duration", type duration}, {"Exclusive Duration", type duration}, {"Exclusive Duration (%)", Percentage.Type}}),
+		    AddPartitionId = (targetTable as table) => Table.AddColumn(targetTable, "PartitionId", each Text.Combine({[Id], ".", [Partition Key]}), type text),
+		    RemovePartitionId = (column as any) => if column is table then Table.RemoveColumns(column, {"PartitionId"}) else column,
+		    AddedDiagnosticsColumn = Table.NestedJoin(AddPartitionId(#"Changed Type"), {"PartitionId"}, AddPartitionId(#"Diagnostics_Detailed_2026-06-05_11:09"), {"PartitionId"}, "Diagnostics", JoinKind.LeftOuter),
+		    RemovedPartitionIdOnDiagnostics = Table.TransformColumns(AddedDiagnosticsColumn, {"Diagnostics", RemovePartitionId}, null, MissingField.UseNull),
+		    RemovedPartitionId = RemovePartitionId(RemovedPartitionIdOnDiagnostics)
+		in
+		    RemovedPartitionId
+		```
+	lineageTag: cab7e629-c0d1-482a-88cb-817e113c3985
+	queryGroup: Diagnósticos
+
+expression Diagnostics_Counters_2026-06-05_11:52 = ```
+		let
+		    TransformCsv = (filecontents as binary) => [
+		        Source = Csv.Document(filecontents,[Delimiter=",", Columns=9, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+		        result = Table.PromoteHeaders(Source, [PromoteAllScalars=true])
+		    ][result],
+		    CsvFiles = #table(type table[Id = text, File = text], {
+		        {"1.3", "C:\Users\william.souza\Microsoft\Power BI Desktop Store App\Traces\Diagnostics\EvaluationCounters_20260605T113125.408-feca63df-4eda-4a3f-b584-67161469f029-3-001.csv"}
+		    }),
+		    GetContents = Table.AddColumn(CsvFiles, "Content", each File.Contents([File])),
+		    AddColumn = Table.AddColumn(GetContents, "Transform File", each TransformCsv([Content])),
+		    ExpandedTransformFile = Table.ExpandTableColumn(AddColumn, "Transform File", 
+		                { "Timestamp", "Processor Time (%)", "Total Processor Time", "IO Data Bytes Per Second", "Commit (bytes)", "Working Set (bytes)" },
+		                { "Timestamp", "Processor Time (%)", "Total Processor Time", "IO Data Bytes Per Second", "Commit (bytes)", "Working Set (bytes)" }),
+		    TransformedColumns = Table.TransformColumnTypes(ExpandedTransformFile,
+		        {{"Timestamp", type datetime}, {"Processor Time (%)", Percentage.Type}, {"Total Processor Time", type duration}, {"IO Data Bytes Per Second", type number}, {"Commit (bytes)", Int64.Type}, {"Working Set (bytes)", Int64.Type}}),
+		    RemovedColumns = Table.RemoveColumns(TransformedColumns, {"File", "Content"})
+		in
+		    RemovedColumns
+		```
+	lineageTag: 94a611a7-0495-4cd0-9474-50212a1bb940
+	queryGroup: Diagnósticos
+
+expression Diagnostics_Detailed_2026-06-05_11:52 = ```
+		let
+		    Source = Json.Document(File.Contents("C:\Users\william.souza\Microsoft\Power BI Desktop Store App\Traces\Diagnostics\Diagnostics_Detailed_20260605T115227.735-1dec23b4-3fec-4f29-8e70-ca3829acf3f3.json")),
+		    #"Converted to Table" = Table.FromList(Source, Splitter.SplitByNothing(), null, null, ExtraValues.Error),
+		    #"Expanded Column1" = Table.ExpandRecordColumn(#"Converted to Table", "Column1",
+		        {"Id", "Query", "Step", "Category", "DataSourceKind", "Operation", "StartTime", "EndTime", "ExclusiveDurationPct", "ExclusiveDuration", "Resource", "DataSourceQuery", "AdditionalInfo", "RowCount", "ContentLength", "IsUserQuery", "Path", "GroupId", "PartitionKey", "Process", "ActivityId", "DataSourceOperationIds"},
+		        {"Id", "Query", "Step", "Category", "Data Source Kind", "Operation", "Start Time", "End Time", "Exclusive Duration (%)", "Exclusive Duration", "Resource", "Data Source Query", "Additional Info", "Row Count", "Content Length", "Is User Query", "Path", "Group Id", "Partition Key", "Process", "Activity Id", "Data Source Operation Identifiers"}),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Expanded Column1", 
+		        {{"Id", type text}, {"Query", type text}, {"Step", type text}, {"Category", type text}, {"Data Source Kind", type text}, {"Operation", type text}, {"Start Time", type datetime}, {"End Time", type datetime}, {"Exclusive Duration (%)", Percentage.Type}, {"Exclusive Duration", type duration}, {"Resource", type text}, {"Data Source Query", type text}, {"Additional Info", type any}, {"Row Count", Int64.Type}, {"Content Length", Int64.Type}, {"Is User Query", type logical}, {"Path", type text}, {"Group Id", type number}, {"Partition Key", type text}, {"Process", type text}, {"Activity Id", type text}, {"Data Source Operation Identifiers", type any}})
+		in
+		    #"Changed Type"
+		```
+	lineageTag: 0a5c23e7-a34a-4fcd-acdc-65ea28e77c25
+	queryGroup: Diagnósticos
+
+expression Diagnostics_Aggregated_2026-06-05_11:52 = ```
+		let
+		    Source = Json.Document(File.Contents("C:\Users\william.souza\Microsoft\Power BI Desktop Store App\Traces\Diagnostics\Diagnostics_Aggregated_20260605T115227.735-1dec23b4-3fec-4f29-8e70-ca3829acf3f3.json")),
+		    #"Converted to Table" = Table.FromList(Source, Splitter.SplitByNothing(), null, null, ExtraValues.Error),
+		    #"Expanded Column1" = Table.ExpandRecordColumn(#"Converted to Table", "Column1",
+		        {"Id", "Query", "Step", "Category", "DataSourceKind", "Operation", "StartTime", "EndTime", "ExclusiveDurationPct", "ExclusiveDuration", "Resource", "DataSourceQuery", "AdditionalInfo", "RowCount", "ContentLength", "IsUserQuery", "Path", "GroupId", "PartitionKey"},
+		        {"Id", "Query", "Step", "Category", "Data Source Kind", "Operation", "Start Time", "End Time", "Exclusive Duration (%)", "Exclusive Duration", "Resource", "Data Source Query", "Additional Info", "Row Count", "Content Length", "Is User Query", "Path", "Group Id", "Partition Key"}),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Expanded Column1", 
+		        {{"Id", type text}, {"Query", type text}, {"Step", type text}, {"Category", type text}, {"Data Source Kind", type text}, {"Operation", type text}, {"Start Time", type datetime}, {"End Time", type datetime}, {"Exclusive Duration (%)", Percentage.Type}, {"Exclusive Duration", type duration}, {"Resource", type text}, {"Data Source Query", type text}, {"Additional Info", type any}, {"Row Count", Int64.Type}, {"Content Length", Int64.Type}, {"Is User Query", type logical}, {"Path", type text}, {"Group Id", type number}, {"Partition Key", type text}}),
+		    #"Linhas Classificadas" = Table.Sort(#"Changed Type",{{"Exclusive Duration", Order.Descending}})
+		in
+		    #"Linhas Classificadas"
+		```
+	lineageTag: 729d6781-69c4-41c1-b36f-9d77bdd1d6db
+	queryGroup: Diagnósticos
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+
+expression Diagnostics_Partitions_2026-06-05_11:52 = ```
+		let
+		    Source = Json.Document(File.Contents("C:\Users\william.souza\Microsoft\Power BI Desktop Store App\Traces\Diagnostics\Diagnostics_Partitions_20260605T115227.735-1dec23b4-3fec-4f29-8e70-ca3829acf3f3.json")),
+		    #"Converted to Table" = Table.FromList(Source, Splitter.SplitByNothing(), null, null, ExtraValues.Error),
+		    #"Expanded Column1" = Table.ExpandRecordColumn(#"Converted to Table", "Column1",
+		        {"Id", "PartitionKey", "FirewallGroup", "AccessedResources", "PartitionInputs", "Expression", "StartTime", "EndTime", "Duration", "ExclusiveDuration", "ExclusiveDurationPct"},
+		        {"Id", "Partition Key", "Firewall Group", "Accessed Resources", "Partition Inputs", "Expression", "Start Time", "End Time", "Duration", "Exclusive Duration", "Exclusive Duration (%)"}),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Expanded Column1", 
+		        {{"Id", type text}, {"Partition Key", type text}, {"Firewall Group", type text}, {"Accessed Resources", type any}, {"Partition Inputs", type any}, {"Expression", type text}, {"Start Time", type datetime}, {"End Time", type datetime}, {"Duration", type duration}, {"Exclusive Duration", type duration}, {"Exclusive Duration (%)", Percentage.Type}}),
+		    AddPartitionId = (targetTable as table) => Table.AddColumn(targetTable, "PartitionId", each Text.Combine({[Id], ".", [Partition Key]}), type text),
+		    RemovePartitionId = (column as any) => if column is table then Table.RemoveColumns(column, {"PartitionId"}) else column,
+		    AddedDiagnosticsColumn = Table.NestedJoin(AddPartitionId(#"Changed Type"), {"PartitionId"}, AddPartitionId(#"Diagnostics_Detailed_2026-06-05_11:52"), {"PartitionId"}, "Diagnostics", JoinKind.LeftOuter),
+		    RemovedPartitionIdOnDiagnostics = Table.TransformColumns(AddedDiagnosticsColumn, {"Diagnostics", RemovePartitionId}, null, MissingField.UseNull),
+		    RemovedPartitionId = RemovePartitionId(RemovedPartitionIdOnDiagnostics)
+		in
+		    RemovedPartitionId
+		```
+	lineageTag: f64ccd25-b56b-4d1b-8194-3aab0c592a32
+	queryGroup: Diagnósticos
+
