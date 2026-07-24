@@ -407,8 +407,7 @@ table Absenteismo
 
 	column Jornada =
 			
-			IF(Absenteismo[CODSECAO] in {"001.002.04.02.002","001.002.04.03.002","001.002.04.04.002","001.002.04.05.003","001.002.04.05.004","001.002.04.06.003","001.002.04.06.004","001.002.04.07.002","001.002.04.09.002"},
-			IF(Absenteismo[JORNADADEVIDA] > 300,300,Absenteismo[JORNADADEVIDA]),Absenteismo[JORNADADEVIDA])
+			Absenteismo[JORNADADEVIDA]
 		lineageTag: 4d233c9a-d587-4a5e-85c9-4c750c2595e2
 		summarizeBy: sum
 
