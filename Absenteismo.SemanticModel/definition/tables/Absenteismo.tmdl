@@ -231,6 +231,7 @@ table Absenteismo
 			IF(Absenteismo[BASE] = Absenteismo[ATRASO],0,
 			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" && Absenteismo[CODSECAO] in {"001.002.04.02.002","001.002.04.03.002","001.002.04.04.002","001.002.04.05.003","001.002.04.05.004","001.002.04.06.003","001.002.04.06.004","001.002.04.07.002","001.002.04.09.002"} && Absenteismo[ATRASO] < 300 && Absenteismo[DATA] <= DATE(2026,05,15),0 ,
 			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" && Absenteismo[CODSECAO] in {"001.002.04.02.002","001.002.04.03.002","001.002.04.04.002","001.002.04.05.003","001.002.04.05.004","001.002.04.06.003","001.002.04.06.004","001.002.04.07.002","001.002.04.09.002"} && Absenteismo[DATA] <= DATE(2026,05,15),Absenteismo[ATRASO] - (Absenteismo[JORNADADEVIDA]-Absenteismo[Jornada]),
+			--adicionada regra se jornada normal e codigo abono 0024 retorna tempo atraso a partir de 21/07/26
 			IF(Absenteismo[TipoClassificacao] = "Jornada Normal" && Absenteismo[CODABONO]= "0024" ,Absenteismo[ATRASO],
 			IF(Absenteismo[TipoClassificacao] = "Abono: Folga",0,
 			IF(Absenteismo[TipoClassificacao] = "Abono: Serviço Militar",Absenteismo[ABONO],
@@ -255,7 +256,8 @@ table Absenteismo
 			IF(Absenteismo[TipoClassificacao] = "Abono: Licença Matrimonial",Absenteismo[ABONO],
 			IF(Absenteismo[TipoClassificacao] = "Atestado",Absenteismo[JORNADADEVIDA],
 			IF(Absenteismo[CODABONO] = "0024" && Absenteismo[DATA] >= DATE(2026,07,21),Absenteismo[BASE] - (Absenteismo[HTRAB]),
-			if(Absenteismo[TipoClassificacao]="Jornada Normal",0,
+			--se não entrar em nenhuma condição e tipo jornada normal nao gera ABS a partir de 21/07/26
+			IF(Absenteismo[TipoClassificacao]="Jornada Normal",0,
 			
 			0)))))))))))))))))))))))))))))))))))))))) )))))
 			
