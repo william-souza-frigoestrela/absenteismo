@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
   "name": "9c018a2ade2e2a6f96da",
   "position": {
     "x": 521.07216494845352,
@@ -191,7 +191,7 @@
                             },
                             {
                               "Literal": {
-                                "Value": "'2 - INDUSTRIA ESTRELA'"
+                                "Value": "'4 - TUPÃ'"
                               }
                             }
                           ]
@@ -238,7 +238,7 @@
                                 "1": [
                                   {
                                     "Literal": {
-                                      "Value": "'2 - INDUSTRIA ESTRELA'"
+                                      "Value": "'4 - TUPÃ'"
                                     }
                                   }
                                 ]
@@ -275,7 +275,7 @@
                         "valueMap": [
                           {
                             "0": "1 - FRIGOESTRELA",
-                            "1": "2 - INDUSTRIA ESTRELA"
+                            "1": "4 - TUPÃ"
                           }
                         ]
                       }
