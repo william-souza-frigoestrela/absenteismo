@@ -1,11 +1,11 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
   "name": "8689846e6d61405de4d1",
   "position": {
     "x": 19.45288753799392,
     "y": 200.36474164133739,
     "z": 0,
-    "height": 486.32218844984806,
+    "height": 457.14285714285717,
     "width": 1222.613981762918,
     "tabOrder": 0
   },
@@ -518,7 +518,7 @@
         }
       },
       {
-        "name": "2ae262e4e4d690207780",
+        "name": "efa6421b47d80c56194c",
         "field": {
           "Column": {
             "Expression": {
@@ -532,7 +532,7 @@
         "type": "Categorical"
       },
       {
-        "name": "dc3cdb60ba319a8adcd5",
+        "name": "5ca82e4a400b1978cb51",
         "field": {
           "Column": {
             "Expression": {
@@ -546,7 +546,7 @@
         "type": "Categorical"
       },
       {
-        "name": "27316a773b1d9e941097",
+        "name": "9106fe854944e26ad1ae",
         "field": {
           "Column": {
             "Expression": {
@@ -560,7 +560,7 @@
         "type": "Categorical"
       },
       {
-        "name": "33dac7bc020198c88b26",
+        "name": "d1a65c6d009c0b97b9c0",
         "field": {
           "Column": {
             "Expression": {
@@ -574,7 +574,7 @@
         "type": "Categorical"
       },
       {
-        "name": "d276f7c27ec3ce3308bc",
+        "name": "8748462dc4c9a5621c51",
         "field": {
           "Column": {
             "Expression": {
@@ -588,7 +588,7 @@
         "type": "Categorical"
       },
       {
-        "name": "ed1fc67a040a3d9710e9",
+        "name": "7c9a08ba1406c166a2cd",
         "field": {
           "Column": {
             "Expression": {
@@ -602,7 +602,7 @@
         "type": "Categorical"
       },
       {
-        "name": "b7993ff710aa1004e7ce",
+        "name": "954a7364c8b0d4ba79c6",
         "field": {
           "Column": {
             "Expression": {
@@ -616,7 +616,7 @@
         "type": "Categorical"
       },
       {
-        "name": "77249f4073987920be76",
+        "name": "c9a5a723609eab812adb",
         "field": {
           "Column": {
             "Expression": {
@@ -630,7 +630,7 @@
         "type": "Categorical"
       },
       {
-        "name": "d093dfec6c1a4389400c",
+        "name": "200686217426353b0863",
         "field": {
           "Column": {
             "Expression": {
@@ -644,7 +644,7 @@
         "type": "Categorical"
       },
       {
-        "name": "cd580695832b14538c9d",
+        "name": "c5cb6dfd9272291ba024",
         "field": {
           "Column": {
             "Expression": {
@@ -658,7 +658,7 @@
         "type": "Categorical"
       },
       {
-        "name": "8147edeecdbd55d00b90",
+        "name": "cf3482764a13a1b667a0",
         "field": {
           "Column": {
             "Expression": {
@@ -672,7 +672,7 @@
         "type": "Categorical"
       },
       {
-        "name": "50b543b4e4c1821c2067",
+        "name": "083db6ecc3855212672a",
         "field": {
           "Column": {
             "Expression": {
@@ -686,7 +686,7 @@
         "type": "Categorical"
       },
       {
-        "name": "aa2624b0a2c77cc08a31",
+        "name": "cc74fa0774ac6c00e164",
         "field": {
           "Column": {
             "Expression": {
@@ -700,7 +700,7 @@
         "type": "Categorical"
       },
       {
-        "name": "7ea319f7b088694da2e7",
+        "name": "f719076c7b9db6beb710",
         "field": {
           "Column": {
             "Expression": {
@@ -714,7 +714,7 @@
         "type": "Categorical"
       },
       {
-        "name": "250919bbb77370dc087c",
+        "name": "1518aedb8d43e067c540",
         "field": {
           "Column": {
             "Expression": {
@@ -728,7 +728,7 @@
         "type": "Categorical"
       },
       {
-        "name": "f602130784091e8d7190",
+        "name": "ecaf649db3a0095d126e",
         "field": {
           "Column": {
             "Expression": {
@@ -742,7 +742,7 @@
         "type": "Categorical"
       },
       {
-        "name": "af87a1ec0581448be800",
+        "name": "eef581ac19a0d0579ec6",
         "field": {
           "Measure": {
             "Expression": {
@@ -756,7 +756,7 @@
         "type": "Advanced"
       },
       {
-        "name": "1642d65eaab77a0a150e",
+        "name": "5a9bb76865a433e2619a",
         "field": {
           "Measure": {
             "Expression": {
@@ -770,7 +770,7 @@
         "type": "Advanced"
       },
       {
-        "name": "bba7b4ba0a7d94ca29ab",
+        "name": "53b4d0a7e117db4d21d6",
         "field": {
           "Measure": {
             "Expression": {
@@ -784,7 +784,7 @@
         "type": "Advanced"
       },
       {
-        "name": "9b0a5ebad20301516680",
+        "name": "d1a4d49e4b237d5105ce",
         "field": {
           "Measure": {
             "Expression": {
@@ -798,7 +798,7 @@
         "type": "Advanced"
       },
       {
-        "name": "2f38bcb3910331714a78",
+        "name": "38caff454d88249e3d67",
         "field": {
           "Measure": {
             "Expression": {
@@ -812,7 +812,7 @@
         "type": "Advanced"
       },
       {
-        "name": "2e5ed5e1a021246000eb",
+        "name": "377aaa1e60bd5a3d0672",
         "field": {
           "Measure": {
             "Expression": {
