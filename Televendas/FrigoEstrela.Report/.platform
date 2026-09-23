@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "FrigoEstrela"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a31ff6e5-fe12-49c5-ba17-66ef53bd02ca"
+  }
+}

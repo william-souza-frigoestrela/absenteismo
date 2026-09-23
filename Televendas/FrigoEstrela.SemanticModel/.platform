@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "FrigoEstrela"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "14959490-05ac-4159-8bd3-2179ebc0ead4"
+  }
+}

@@ -1,0 +1,12 @@
+// Bem-vindo ao modo de exibição de consulta DAX! Saiba mais sobre consultas DAX em https://aka.ms/dax-queries.
+// Clique com o botão direito do mouse em tabelas, colunas ou medidas no painel de dados para acessar consultas rápidas ou peça ajuda ao Copilot para escrever DAX.
+
+// Selecione "Executar" para experimentar esta consulta DAX de exemplo.
+EVALUATE
+ROW(
+    "fat", [Faturamento Total],
+    "momFat", [MoM Faturamento %],
+    "pedidos", [Total de Pedidos],
+    "ticket", [Ticket Mediano],
+    "vend", [Vendedores Ativos]
+)

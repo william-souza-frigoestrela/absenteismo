@@ -1,0 +1,28 @@
+relationship 9442c947-761d-9bd0-feea-22a0f5bb5deb
+	fromColumn: F_Discador.Data_Ultima
+	toColumn: D_Calendario.Data
+
+relationship 48a1ed99-40a8-9a58-160f-ae168b991e2c
+	fromColumn: F_Yuzap_Conversas.DataCriada
+	toColumn: D_Calendario.Data
+
+relationship 606356ac-9bba-3af9-522a-5720bc72f2d7
+	fromColumn: F_Discador.telefone
+	toColumn: D_Telefone.Telefone
+
+relationship 1ca4a175-1b98-c1c9-7e7f-c1bfc3a98cc5
+	fromColumn: F_Yuzap_Conversas.telefone_contato
+	toColumn: D_Telefone.Telefone
+
+relationship aae393c4-3209-0160-408e-0dddaede0b91
+	fromColumn: DCVVQ_VENDAGERALTELEVENDAS.DATA
+	toColumn: D_Calendario.Data
+
+relationship 074bb582-ac01-fc49-f25b-54e038fd2833
+	fromColumn: DCVVQ_VENDAGERALTELEVENDAS.SEQCLIENTE
+	toColumn: Dim_Cliente.SEQCLIENTE
+
+relationship 76414267-6375-ad5a-2b5a-22ec4c8f9244
+	fromColumn: F_Yuzap_Conversas.'data.attr_cdigo_cliente'
+	toColumn: Dim_Cliente.SEQCLIENTE
+

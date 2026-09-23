@@ -1,0 +1,39 @@
+table Seletor_Metrica_Tabulacao
+	lineageTag: bdf0ba73-66d2-4460-b983-e0c1a683ca6f
+
+	column Metrica
+		lineageTag: 0c5e0719-7a2d-43b9-a39d-7f8db63dada7
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Metrica]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ordem
+		formatString: 0
+		lineageTag: 33377aed-5147-417a-bb11-af00dcdd3af2
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Ordem]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Seletor_Metrica_Tabulacao = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "Metrica", STRING,
+				    "Ordem", INTEGER,
+				    {
+				        {"Discado", 1},
+				        {"Alô", 2},
+				        {"CPC", 3},
+				        {"Target", 4},
+				        {"Recusa", 5},
+				        {"Para Descarte", 6}
+				    }
+				)
+
+	annotation PBI_Id = 156d3a3590e04413be652f7cff4286cc
+

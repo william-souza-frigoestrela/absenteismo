@@ -1,0 +1,30 @@
+table Consulta2
+	lineageTag: 07ae92ed-a222-4b62-9fd3-df2b60b52404
+
+	column Consulta2
+		dataType: string
+		lineageTag: 91e4a38b-d2c9-42c0-bc38-4eba5fab4311
+		summarizeBy: none
+		sourceColumn: Consulta2
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Consulta2 = m
+		mode: import
+		source =
+				let
+				    Fonte = Web.Contents(
+				        "https://fdzwlqkdmzmcsslxcakp.supabase.co/functions/v1/bi-query?view=conversations&attrs=cdigo_cliente&limit=10000",
+				        [
+				            Headers=[#"x-api-key"="HCXXoKabTLQQcz3s+T4L5fjm"],
+				            ManualStatusHandling={500}
+				        ]
+				    ),
+				    corpo = Text.FromBinary(Fonte)
+				in
+				    corpo
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Text
+
